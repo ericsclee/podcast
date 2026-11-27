@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.605
+Today's paper is "Capital Structure and Firm Outcomes: Evidence from Dividend Recapitalizations in Private Equity," by Abhishek Bhardwaj, Abhinav Gupta, and Sabrina Howell.
+
+00:00:11.605 --> 00:00:30.699
+It is a National Bureau of Economic Research working paper, first posted in January twenty twenty-five and revised in April twenty twenty-five. So it has not been peer reviewed yet. Think of this as the opening of a seminar: the question, the setting, the literature, what they do, and what they find.
+
+00:00:31.299 --> 00:00:35.928
+Let's start with the question. What happens to a firm when it takes on a lot more debt?
+
+00:00:36.528 --> 00:00:50.757
+That sounds like a textbook question, and it is. Standard capital structure theory says more debt brings a tax benefit, but also a higher chance of default. The trade-off between the two is what sets a firm's optimal leverage.
+
+00:00:50.757 --> 00:00:56.773
+But the causal link from debt to default is surprisingly hard to show in data. There are two problems.
+
+00:00:57.373 --> 00:01:08.979
+The first is selection. Safer firms choose to take on more debt. So if you just compare firms, high debt can look harmless, or even good, because the firms carrying it were healthy to begin with.
+
+00:01:09.579 --> 00:01:20.395
+The second is that new debt usually brings cash. The firm borrows to build a plant or launch a product. Then you cannot tell whether the debt or the project drives what happens next.
+
+00:01:20.995 --> 00:01:31.555
+The authors find a setting that deals with the second problem, and a source of variation that helps with the first. The setting is the dividend recapitalization in private equity.
+
+00:01:32.155 --> 00:01:49.499
+Here is how it works. A private equity firm buys a company in a leveraged buyout, using a lot of debt. A year or two later, the private equity firm has the company borrow again. The new loan is backed by the company's cash flows. And the proceeds do not go into the business.
+
+00:01:49.499 --> 00:01:58.587
+They are paid out to the fund as a dividend. So the company ends up with much more debt and no new resources. That is what makes it a clean test of leverage.
+
+00:01:59.187 --> 00:02:15.784
+This is different from a dividend recap at a public company, where the debt is usually small relative to assets and disclosure rules limit abuses. It is also different from the original buyout, where debt rises but the company also gets a new owner and a new management team.
+
+00:02:16.384 --> 00:02:28.800
+The scale is large. In the authors' data there are sixty-one thousand six hundred twenty-eight buyouts in the United States. About one thousand five hundred seventy-two are followed by a dividend recap.
+
+00:02:28.800 --> 00:02:46.187
+That is two point six percent of buyouts, but nine point three percent of leveraged loan volume, because these are bigger deals. They typically happen one to three years after the buyout. In twenty twenty-four there were about two hundred, worth roughly one hundred twenty-five billion dollars.
+
+00:02:46.187 --> 00:02:59.115
+And the average recap adds eighty-four percent to the company's total debt. The typical target had two hundred fifty-six million dollars of debt after the buyout and then borrowed another two hundred fourteen million.
+
+00:02:59.715 --> 00:03:14.200
+Now, the debate around these deals. Critics, including creditors in bankruptcy cases, say they are a way to strip cash out of a company and leave it insolvent. Buffets and KB Toys are examples. The industry says the opposite.
+
+00:03:14.200 --> 00:03:26.829
+Recaps are rewards for companies that are doing well, and lenders would not fund them otherwise. There is also a mild argument for them: they let the fund hold the company longer, and more debt can discipline management.
+
+00:03:27.429 --> 00:03:43.621
+The authors lay out what could go wrong in terms of incentives. A recap pays cash to the fund early. That makes the fund's early returns look good. The fund managers can then raise their next fund on the strength of those returns, and pay less attention to the current fund.
+
+00:03:43.621 --> 00:03:59.621
+And once the managers have taken some money out, their stake looks more like an option. They have less to lose, so they may push the company toward riskier choices. That risk is fine for the investors, but not for employees and lenders, who cannot gain from big upside.
+
+00:04:00.221 --> 00:04:03.208
+Now the literature. I'd group it into four strands.
+
+00:04:03.808 --> 00:04:23.968
+The first is work on capital structure and distress. Most of it is descriptive, or studies how leverage interacts with a macroeconomic shock, such as a financial crisis. A few papers get closer to causal. One uses unexpected snowfall at ski hotels to show that less debt overhang improves performance.
+
+00:04:23.968 --> 00:04:29.173
+But the authors say no one has tried to find a causal effect of total debt on bankruptcy.
+
+00:04:29.773 --> 00:04:40.931
+The second is work on what determines leverage. Much of it focuses on demand: what firms want. This paper stresses supply instead. Firms take on more debt when credit is cheap.
+
+00:04:41.531 --> 00:04:59.131
+The third is private equity. The big themes are that buyouts target weak firms, improve them, and sell them for more. Existing work on debt in private equity is mostly descriptive. Dividend recaps are different, because they target healthy firms, and not many papers have looked at them.
+
+00:04:59.131 --> 00:05:03.205
+The earlier work on recaps is small-sample, mostly at public firms.
+
+00:05:03.805 --> 00:05:14.451
+The fourth is work on fund managers and their incentives, including how interim performance drives fundraising. This paper ties into that literature through its mechanism.
+
+00:05:15.051 --> 00:05:27.893
+The paper's contribution is to bring all of this together: a causal estimate of debt on distress, a first systematic look at what the authors call leveraged payouts, and evidence on who gains and who loses.
+
+00:05:28.493 --> 00:05:29.709
+So what do they do?
+
+00:05:30.309 --> 00:05:45.904
+The data come from many sources. Deal and fund data come from PitchBook, and loan data from two commercial loan databases. Return data come from a large fund-of-funds and from the Private Capital Universe database, which was formerly called Burgiss.
+
+00:05:45.904 --> 00:05:54.245
+And for real outcomes like employment and wages, they match about thirty-three thousand five hundred firms to the Census Bureau's business records.
+
+00:05:54.845 --> 00:06:10.739
+The main outcome is financial distress, meaning bankruptcy or a restructuring of the debt. Over the ten years after a recap, distress occurs for nine point two percent of targets. For comparable firms with no recap, it is three point four percent.
+
+00:06:11.339 --> 00:06:24.203
+But a simple comparison suffers from selection. So the authors use an instrumental variable. The idea is that private equity firms are opportunistic. When credit is cheap for them, they do more recaps.
+
+00:06:24.803 --> 00:06:41.400
+Here is how they get variation in credit supply. Most leveraged loans are bought by collateralized loan obligations. These are pools of at least one hundred loans, financed by investors, and run by a manager. Each pool is set up with a bank underwriting it.
+
+00:06:41.400 --> 00:06:57.592
+When a private equity firm has a lending relationship with such a bank, it is easier to place the firm's loans in that bank's new pools. So the instrument is the volume of loan pools being formed by the banks that the private equity firm already works with, in the months before the deal.
+
+00:06:57.592 --> 00:07:04.909
+It is a shock to the firm's access to cheap credit, and it comes from banks and loan managers, not from the portfolio company.
+
+00:07:05.509 --> 00:07:17.776
+They use a stacked design. Each recap company is matched to similar buyouts, with similar timing, industry, and deal size, and sponsors of similar size. These controls never did a recap.
+
+00:07:18.376 --> 00:07:33.821
+The authors argue the instrument is valid for several reasons. A single loan is only about one percent of a pool, so no company drives the creation of a pool. The loan pools are formed months before the recap, and the timing runs from the pool to the deal.
+
+00:07:33.821 --> 00:07:50.013
+And they find no change in recap activity before the shock, so firms are not just waiting for a good window. The first stage is strong. A one standard deviation rise in the instrument raises the chance of a recap by about thirteen and a half percentage points.
+
+00:07:50.613 --> 00:08:06.976
+Now the results, starting with the selection story. The simple ordinary least squares results are positive but small. Ten years out, a recap is associated with a three point nine percentage point higher chance of distress. That is about forty-two percent of the mean.
+
+00:08:06.976 --> 00:08:24.533
+For other outcomes the simple estimates are null or even good. So the data say: recaps go to bigger, healthier firms. Targets are larger, with deals of about six hundred seventy-six million dollars against two hundred ninety-four million for controls, and their deal returns are higher.
+
+00:08:24.533 --> 00:08:27.243
+That fits the industry's view, and not the media's.
+
+00:08:27.843 --> 00:08:41.987
+But the instrumental variable estimate is much larger. A recap raises the chance of distress within ten years by about twenty-two percentage points. That is about two point four times the average among recap targets.
+
+00:08:41.987 --> 00:08:50.840
+The authors stress this is a local effect, for firms that did a recap only because credit was unusually cheap. Those firms were on the margin.
+
+00:08:51.440 --> 00:09:05.285
+Is that number plausible? The authors check it against the Altman Z-score, a classic model for predicting failure. Using the typical recap, equity falls from about ninety-six percent of liabilities to about seven percent.
+
+00:09:05.285 --> 00:09:18.619
+In the model, that moves a firm about one fifth of the way from a safe firm to a failed one. That matches the twenty-two points. So the authors read their result as what theory would predict for a very large jump in leverage.
+
+00:09:18.619 --> 00:09:29.925
+They also estimate an intensive margin: a one percentage point increase in the size of the recap relative to the deal raises distress by about three point three percentage points.
+
+00:09:30.525 --> 00:09:44.499
+Next, real outcomes. Using Census data, a recap raises the chance a firm exits. The effect is forty-seven percentage points over four years, about three times the mean. But it also raises good outcomes.
+
+00:09:44.499 --> 00:09:55.976
+The chance of going public is much higher, around forty times the mean over six years, and among survivors, there are more cases of very high revenue growth. So recaps fatten both tails.
+
+00:09:56.576 --> 00:10:13.557
+For employees, the picture is mostly negative. Among surviving firms, wage growth is lower by fifty-three percentage points over four years, against a mean decline of four points. Payroll falls as well, mainly because of large contractions among the worst performers.
+
+00:10:13.557 --> 00:10:23.797
+Employment growth is lower but not significantly so. The authors link this to risk: employees bear the downside of the bad outcomes, and the upside goes to owners.
+
+00:10:24.397 --> 00:10:39.800
+Now investors. At the deal level, recaps raise returns. The internal rate of return is higher, which is partly mechanical because cash comes sooner. The cash multiple is positive but not significant. The spread of outcomes widens.
+
+00:10:39.800 --> 00:10:47.907
+And holding periods are longer: seven point three years on average for recap deals versus five point eight for buyouts overall.
+
+00:10:48.507 --> 00:11:04.827
+But at the fund level, the sign flips. Recaps reduce the fund's cash multiple, by an amount equal to ninety-seven percent of the mean, and the public market equivalent by forty-one percent of the mean. The effect on the internal rate of return is not significant.
+
+00:11:05.427 --> 00:11:16.819
+How can a deal do better while the fund does worse? The authors give a moral hazard story, and test each step. Recaps cause a big jump in cash distributed to the fund in the year after the deal.
+
+00:11:16.819 --> 00:11:34.141
+They sharply raise the chance the firm launches a new fund within the next year, about twelve times the mean. And the old fund suffers. It does fewer new buyouts, and the later deals in that fund have lower returns. The authors read this as fund managers shifting attention to the new fund.
+
+00:11:34.741 --> 00:11:50.784
+Last, creditors. Recap loans carry an interest spread about twenty-one basis points higher than other loans, which is five percent above the average. So the new lenders are partly paid for the extra risk. But for lenders who were already there, the loan price falls.
+
+00:11:50.784 --> 00:12:07.211
+Within three months of a recap, the average price drops about thirteen percentage points. The authors note this is an ordinary least squares result, because the instrument was too weak in that sample. They argue the true effect is probably larger, given the positive selection.
+
+00:12:07.811 --> 00:12:15.107
+The authors' takeaway is that dividend recaps are not simply asset stripping, because they are mostly done on healthy firms.
+
+00:12:15.107 --> 00:12:29.357
+But when credit is cheap and recaps are pushed beyond what the firm's strength would support, the added debt raises the risk of distress sharply, hurts employees and earlier lenders, and helps fund managers at the expense of their own investors.
+
+00:12:29.357 --> 00:12:41.432
+They add that this matters more as loan pools keep growing and other ways to exit are less available. They also say it is a step toward understanding how debt affects firms, though not a true experiment.
+
+00:12:42.032 --> 00:12:43.205
+Thanks for listening.
