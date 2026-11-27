@@ -1,0 +1,6 @@
+.DS_Store
+models/
+work/
+paper/
+episodes/*/script*.txt
+episodes/*/episode-v*.mp3
