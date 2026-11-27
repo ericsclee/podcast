@@ -1,0 +1,157 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.416
+Today's paper is "Local Journalism under Private Equity Ownership," by Michael Ewens, Arpit Gupta, and Sabrina Howell. It is a working paper, the version I have is dated April twenty twenty-three.
+
+00:00:12.416 --> 00:00:20.203
+Think of this as the opening of a seminar: the question, the economics behind it, the literature, what they do, and what they find.
+
+00:00:20.803 --> 00:00:28.184
+Let's start with the question. When a private equity firm buys a local daily newspaper, what happens to local democracy?
+
+00:00:28.784 --> 00:00:45.893
+This matters because of what local newspapers do. There is a long line of work, going back to Tocqueville, arguing that newspapers are central to representative government. They tell citizens who is running, what the county council is deciding, and what the zoning board just approved.
+
+00:00:45.893 --> 00:00:50.523
+That information holds local officials accountable and gets people to the polls.
+
+00:00:51.123 --> 00:01:07.997
+Local papers have been struggling for two decades, as readers and advertisers moved online. Most research on that decline looks at the demand side: changing tastes and new technology. This paper looks at the supply side. Who owns the papers, and what do they want from them?
+
+00:01:08.597 --> 00:01:26.325
+Here is the setting. Newspapers have traditionally been owned by families, or by the state in many countries. Owners like that often care about influence and reputation, not only profit. Private equity is close to the opposite. The goal is to raise firm value quickly and sell.
+
+00:01:26.325 --> 00:01:36.736
+In this sample, the share of daily newspapers owned by private equity rose from under five percent in two thousand two to about twenty-one percent in two thousand nineteen.
+
+00:01:37.336 --> 00:01:39.768
+The authors lay out two views of what that does.
+
+00:01:40.368 --> 00:01:55.280
+The optimistic view says private equity brings discipline and investment. Owners push papers toward digital platforms and cut waste, so the paper survives and may even do better. Buyout firms say exactly this in their press releases.
+
+00:01:55.880 --> 00:02:08.637
+The pessimistic view starts from a cost asymmetry. Covering local government is expensive. It needs reporters on the ground, attending meetings, with a local office. Every one of those stories is new work.
+
+00:02:08.637 --> 00:02:22.525
+A national story, by contrast, can be written once and run in many papers at almost no extra cost. So an owner who wants quick profit has reason to cut local reporters and fill the paper with shared national content.
+
+00:02:23.125 --> 00:02:39.445
+And local government coverage has a public-good feature. Its benefits go to the whole community, including people who never buy the paper, because television and social media draw on newspaper reporting. A profit-maximizing owner does not capture that benefit.
+
+00:02:39.445 --> 00:02:46.912
+So the authors' prediction is less local coverage, fewer reporters, and then less informed voters and lower participation.
+
+00:02:47.512 --> 00:02:50.456
+Now the literature. I'd group it into three strands.
+
+00:02:51.056 --> 00:03:06.011
+The first is media and politics. This work finds that newspapers raise turnout, make elections more competitive, and affect how politicians behave. When coverage of a representative falls, that representative works less for the district.
+
+00:03:06.011 --> 00:03:21.520
+When newspapers close, elections become less competitive and voters more polarized. Most of this work asks what happens when a paper enters or exits. This paper asks about something quieter: what happens to the content of papers that stay open.
+
+00:03:22.120 --> 00:03:37.885
+The second strand asks whether the internet fills the gap. The evidence says mostly no. Online and social media sources lean toward national content, polarization, and misinformation, and they often rely on newspapers for their source material.
+
+00:03:37.885 --> 00:03:44.755
+The authors take this as support for treating a drop in local newspaper coverage as a real drop in information.
+
+00:03:45.355 --> 00:03:54.976
+The third is private equity and stakeholders. In most industries, studies find that buyouts improve operations, productivity, and sometimes quality.
+
+00:03:54.976 --> 00:04:08.672
+But in sectors with heavy government involvement and weak customer discipline, such as for-profit higher education and nursing homes, the findings are negative. The only earlier work on newspapers is much smaller in scale.
+
+00:04:08.672 --> 00:04:14.624
+This paper offers what the authors say is the first systematic evidence on private equity in media.
+
+00:04:15.224 --> 00:04:16.440
+So what do they do?
+
+00:04:17.040 --> 00:04:31.739
+They build a new data set. They digitize seventeen years of an industry yearbook of daily newspapers, from two thousand one to two thousand seventeen, and extend it to two thousand nineteen. That gives sixteen hundred ten newspapers.
+
+00:04:31.739 --> 00:04:44.197
+Using a deal database, they identify fifty-six private equity deals. Together with later acquisitions by those chains, two hundred sixty-two newspapers were owned by private equity at some point.
+
+00:04:44.797 --> 00:05:03.357
+They then link these to several outcomes. For elections, they use county council, mayor, and sheriff races, plus state legislative and congressional elections, and a national survey. For content, they use the text of articles, and count how many mention words such as city council, mayor, or zoning.
+
+00:05:03.357 --> 00:05:12.189
+For employment, they use job titles on a professional networking site. And they add data on circulation, advertising rates, and closures.
+
+00:05:12.789 --> 00:05:29.472
+The method is a difference-in-differences design. It compares each paper before and after a buyout with papers that were not bought, in the same year. It is staggered, because deals happen at different times. The authors are open that private equity does not buy papers at random.
+
+00:05:29.472 --> 00:05:47.328
+They argue the design is valid because event studies show no pre-trends in content and employment, and they report staggered-timing estimators as a check. They also say the election data are too sparse for event studies, so the political results are less strongly causal than the operational ones.
+
+00:05:47.928 --> 00:05:50.232
+Now the results, starting with politics.
+
+00:05:50.832 --> 00:06:09.179
+For county council elections, turnout falls by about eight tenths of a percentage point after a private equity buyout. That is about nine percent of the average. Total votes fall by around three thousand, on a base of about thirty-two thousand. Mayoral elections show a similar fall in votes.
+
+00:06:09.179 --> 00:06:12.592
+Sheriff elections point the same way, but the sample is small.
+
+00:06:13.192 --> 00:06:23.261
+Higher levels tell the same story. State legislative districts with a private equity paper see about one point six percent fewer votes, and fewer close races.
+
+00:06:23.261 --> 00:06:35.123
+In congressional districts, turnout is lower by about four tenths of a point, and incumbents are eleven percentage points more likely to win re-election. Sitting members also propose fewer bills.
+
+00:06:35.123 --> 00:06:51.720
+In a national survey, the share of people with no opinion of their own House representative rises by two percentage points. But there is no effect on opinions about the president, the senators, or the governor. That is what you would expect if the missing information is local.
+
+00:06:52.320 --> 00:07:10.091
+Next, the channel. Articles about local government fall by three point six percentage points as a share of all articles. That is about eleven percent of the average. In raw numbers, local government articles fall by twenty-three percent, and obituaries by twenty-nine percent.
+
+00:07:10.091 --> 00:07:19.264
+Total articles fall by sixteen point seven percent. The share of articles on national politics rises by one point three percentage points.
+
+00:07:19.864 --> 00:07:35.117
+Staffing fits the cost story. The number of reporters falls by seven point three percent, and editors by eight point nine percent. Interns and freelancers, the cheapest labor, do not change. Total employment falls by about seven percent.
+
+00:07:35.717 --> 00:07:53.765
+On the business side, print circulation falls by roughly eight to eleven percent, and digital circulation rises, though the digital data cover only a small part of the sample. Private equity papers are also much less likely to close. The annual shutdown rate is cut by about three quarters.
+
+00:07:53.765 --> 00:08:04.432
+So these owners are not quickly milking papers and shutting them down. The authors note that, within their data, private equity ownership may have kept about eleven papers open.
+
+00:08:05.032 --> 00:08:09.960
+Now, what the authors do to argue it is private equity itself and not something else.
+
+00:08:10.560 --> 00:08:24.875
+First, demand. Maybe readers just lost interest in local government. But Google searches for local government terms go up, by about two point six percent, after a buyout, and searches for national politics do not change.
+
+00:08:24.875 --> 00:08:29.483
+The authors read this as readers looking elsewhere for the information they lost.
+
+00:08:30.083 --> 00:08:41.176
+Second, survival. Perhaps only the strongest papers remain. But the results hold among papers that survive through the end of the sample, and among survivors with digital circulation.
+
+00:08:41.776 --> 00:08:55.472
+Third, ownership type. Compared with private equity, every other owner type is associated with more local government content, more employees, and higher turnout. Family-owned and independent papers do especially well.
+
+00:08:55.472 --> 00:09:04.261
+And the effects are not explained by scale or chain ownership, since public companies and private chains have more reporters and more local coverage.
+
+00:09:04.861 --> 00:09:21.075
+Fourth, targeting. Private equity tends to buy larger papers inside bigger groups, with higher advertising rates and circulation. That is not a pattern of buying failing papers, and there is no sign it targets papers on local turnout or news interest.
+
+00:09:21.675 --> 00:09:36.992
+They also report a placebo test with randomly assigned deal years, which finds nothing, and an alternative measure of local content built from words that distinguish the local sections of two large newspapers. That measure shows declines too.
+
+00:09:37.592 --> 00:09:54.552
+The authors are clear about limits. Their evidence is strongest for content and employment, and weaker for circulation, closures, and the election results. They also say the welfare effect overall is beyond their scope, since private equity ownership appears to reduce closures.
+
+00:09:55.152 --> 00:10:13.627
+The takeaway, in the authors' words, is that the news a democracy depends on is sensitive to who owns the paper. After private equity buyouts, local papers cover local government less, employ fewer reporters and editors, and the communities around them vote less and have less competitive elections.
+
+00:10:13.627 --> 00:10:28.261
+The authors stress that this is not a claim about private equity in other industries, because newspapers play a special role in civic life. They call for more research, including on whether other models, such as nonprofit ownership, can do better.
+
+00:10:28.861 --> 00:10:30.035
+Thanks for listening.
