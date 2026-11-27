@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:17.941
+Today's paper is "All Clear for Takeoff: Evidence from Airports on the Effects of Infrastructure Privatization," by Sabrina Howell, Yeejin Jang, Hyeik Kim, and Michael Weisbach. It is forthcoming in the Review of Financial Studies, with online publication in twenty twenty-six.
+
+00:00:17.941 --> 00:00:25.728
+Think of this as the opening of a seminar: the question, the economics behind it, the literature, what they do, and what they find.
+
+00:00:26.328 --> 00:00:38.701
+Let's start with the question. Governments around the world are selling or leasing their airports. Does that improve them? And does it matter whether the buyer is a private equity fund or an ordinary private company?
+
+00:00:39.301 --> 00:00:57.029
+This matters because infrastructure is a big part of the economy, and most of it has been government owned. Airports, ports, rail and roads are being privatized across the world. And the buyers are changing. Early on, the buyers were operating companies, often built around one airport.
+
+00:00:57.029 --> 00:01:11.792
+More recently, private equity funds that specialize in infrastructure have become major players. Assets managed by these funds grew from about two hundred billion dollars in twenty ten to over one point one trillion in twenty twenty-two.
+
+00:01:11.792 --> 00:01:19.771
+At the airports in this paper, the private equity share of passenger traffic rose from about two and a half percent to nearly twenty percent.
+
+00:01:20.371 --> 00:01:37.864
+Now the setting. Airports are close to natural monopolies. They have large benefits for the local economy, and they are closely regulated. They make money in two ways. About sixty percent of revenue is aeronautical, meaning fees from airlines for landing, takeoff, and passengers.
+
+00:01:37.864 --> 00:01:55.315
+The rest is commercial, such as shops, parking, and car rental. Airports have high fixed costs. The big ones are already near capacity, and building a new runway is often nearly impossible. So the best way to raise profit is to move more passengers through the same space.
+
+00:01:55.315 --> 00:02:02.995
+That means getting airlines to use bigger, fuller planes, adding international routes, which are more profitable, and using space better.
+
+00:02:03.595 --> 00:02:09.867
+Airports are also run on a common model around the world, which makes them a good setting for comparing countries.
+
+00:02:10.467 --> 00:02:16.739
+Now the economics. There are three ownership types. Government, ordinary private, and private equity.
+
+00:02:17.339 --> 00:02:34.640
+The standard view on privatization is that governments run firms for political goals, such as jobs, and that private owners push harder for profit. But private owners can ignore benefits that go to people outside the firm. And in infrastructure, there is an extra concern: corruption.
+
+00:02:34.640 --> 00:02:44.901
+Because the government is deeply involved, a sale can go to a connected buyer at a low price, and the new owner can enjoy private benefits instead of improving the business.
+
+00:02:45.501 --> 00:02:58.899
+Private equity managers differ here. They are paid mainly from the profit they create, and their deals are financed with lots of debt. So they have little room to enjoy private benefits, and strong reasons to raise efficiency.
+
+00:02:58.899 --> 00:03:03.656
+The authors argue this is why private equity may do better than other private owners.
+
+00:03:04.256 --> 00:03:20.512
+But there is a worry going the other way. A natural monopoly could let a profit-driven owner squeeze customers. Earlier work found harm from private equity in settings like nursing homes and for-profit colleges, where customers are vulnerable and quality is hard to see.
+
+00:03:20.512 --> 00:03:33.781
+The authors argue airports differ. The main customers are airlines, which are well-informed and have bargaining power. Passengers are fairly wealthy and have alternatives. And regulators watch airports closely.
+
+00:03:33.781 --> 00:03:43.808
+They also note that infrastructure funds hold assets much longer than the usual three to five years. In their data, the average holding period is over ten years.
+
+00:03:44.408 --> 00:03:49.656
+So the authors expect that, in this setting, private equity ownership could help passengers.
+
+00:03:50.256 --> 00:03:52.432
+Now the literature, in three strands.
+
+00:03:53.032 --> 00:04:11.485
+The first is on privatization. Most of it studies the wave of sales in formerly socialist economies, and generally finds gains. Newer work stresses that institutions matter, such as property rights. But in those settings, privatization came along with a total change in the economic system.
+
+00:04:11.485 --> 00:04:15.880
+There is little evidence from market economies, and very little on who the buyer is.
+
+00:04:16.480 --> 00:04:30.133
+The second is on infrastructure. It mostly asks how government spending affects growth. Work on who should own infrastructure is thin, and earlier work on airports used small samples or case studies, with mixed results.
+
+00:04:30.733 --> 00:04:47.779
+The third is on what private equity does. Most studies find that firms become more efficient, in industries with competition and little government involvement. In sectors with subsidies, opaque quality, or reliance on implicit contracts, the evidence is more negative.
+
+00:04:47.779 --> 00:04:57.123
+And studies of infrastructure funds as an investment find returns below the market. This paper asks about real outcomes, not investor returns.
+
+00:04:57.723 --> 00:05:04.784
+So the contribution is a global, modern comparison of the three ownership types in transportation infrastructure.
+
+00:05:05.384 --> 00:05:06.493
+Now what they do.
+
+00:05:07.093 --> 00:05:20.427
+The authors hand-collect ownership histories for two thousand four hundred forty-four airports in two hundred seventeen countries, from nineteen ninety-six to twenty nineteen. Of these, four hundred thirty-seven were privatized.
+
+00:05:20.427 --> 00:05:37.557
+They leave out the United States and China, where there has essentially been no privatization. They then collect many outcomes: passengers, flights, routes, airlines, cancellations, quality awards, fees, income statements, and even satellite images to measure terminal size.
+
+00:05:37.557 --> 00:05:42.635
+They also use city-level data on employment and population for the rich countries.
+
+00:05:43.235 --> 00:06:00.600
+They use two empirical strategies. The first is a comparison built on government auctions. The authors look at auctions where both a private equity firm and an ordinary private firm made it to the final round, and where other bidders were knocked out earlier. There are thirty such airports.
+
+00:06:00.600 --> 00:06:16.728
+The idea is the same as the "million dollar plants" design, where the losing site serves as the counterfactual. Bidding is costly, so both bidders must have wanted the airport. The authors argue this takes care of the concern that private equity simply picks winners.
+
+00:06:16.728 --> 00:06:26.221
+They add a test: if private equity's edge came from better forecasts, effects should be smaller in the tight auctions than in looser ones. They find the opposite.
+
+00:06:26.821 --> 00:06:44.357
+The second is a difference-in-differences design on the full sample, with airport and year fixed effects, using never-privatized airports as controls. They show flat pre-trends in event studies, and they argue that staggered timing is not a problem because most observations are untreated.
+
+00:06:44.357 --> 00:06:56.645
+They report that estimators designed for staggered timing give similar results. They also look at deals that change hands after privatization, in both directions, which is rare in this literature.
+
+00:06:57.245 --> 00:06:58.355
+Now the results.
+
+00:06:58.955 --> 00:07:08.747
+In the auction sample, when private equity wins, performance improves across many measures. When the ordinary private bidder wins, there is little or no improvement.
+
+00:07:09.347 --> 00:07:21.293
+Start with efficiency. Domestic passengers per flight rise by about fifteen percent under private equity. The share of large jet aircraft rises by about twenty-three percent of the mean.
+
+00:07:21.893 --> 00:07:34.544
+Next, volume. International passengers and international flights rise by roughly seventy-two to seventy-five percent. The number of international routes rises by about two hundred percent of the mean.
+
+00:07:35.144 --> 00:07:45.789
+Then service. The share of low-cost carriers rises by fourteen points, which is more than the sample mean. The flight cancellation rate falls by about thirty-nine percent.
+
+00:07:46.389 --> 00:07:58.464
+And finance. Net operating income rises by about twenty-eight percent. But operating expenditure per passenger does not change. So the gains come from revenue, not from cost cutting.
+
+00:07:58.464 --> 00:08:06.379
+In the full sample, both airline fees and commercial revenue rise, and employees per passenger do not fall under private equity.
+
+00:08:06.979 --> 00:08:16.323
+After ordinary private deals, the picture is flat. Where there appear to be gains, the authors say pre-trends show that those airports were already improving.
+
+00:08:16.923 --> 00:08:33.541
+One more piece of evidence supports the causal story. When a private equity owner sells to an ordinary private firm, revenue and net income fall. When an ordinary firm sells to private equity, performance improves, with cancellations falling by about twenty percent.
+
+00:08:34.141 --> 00:08:53.555
+Then the local economy. After private equity deals, the share of foreign-born residents in the city rises by about one point six percentage points, which is about seventeen percent. The city employment rate rises by about two point two percentage points. Municipal tax revenue also rises.
+
+00:08:53.555 --> 00:09:07.592
+The authors call these results more speculative, since the link from airport to city is indirect. They also find no loss of traffic at competing airports within two hundred kilometers. So the gains are not just taken from neighbors.
+
+00:09:08.192 --> 00:09:10.987
+Now the mechanisms. The authors point to three.
+
+00:09:11.587 --> 00:09:25.283
+First, pricing. Private equity owners raise runway fees, which are charged per flight, but leave passenger fees unchanged. That makes each flight more expensive, which pushes airlines toward bigger, fuller planes.
+
+00:09:25.883 --> 00:09:37.296
+Second, capacity. Satellite images show terminal size grows about thirty percent within three to five years after private equity privatizations. Runways do not change much.
+
+00:09:37.896 --> 00:09:47.709
+Third, quality. Beyond fewer cancellations, private equity ownership raises the chance of winning a passenger service award after later acquisitions.
+
+00:09:48.309 --> 00:09:56.501
+The authors also show that more competition among airlines is part of the story, through low-cost carriers and new international routes.
+
+00:09:57.101 --> 00:10:04.952
+Then the puzzle: why does ordinary privatization not help? The authors give three pieces of evidence tied to the role of the state.
+
+00:10:05.552 --> 00:10:24.240
+One is corruption. Ordinary private owners improve airports only in low-corruption countries. In high-corruption countries the effects are near zero. Private equity does well in both, and if anything better where corruption is high. The authors read this as ordinary buyers capturing private benefits.
+
+00:10:24.840 --> 00:10:43.123
+Another is flag carriers, the state-owned national airlines. The effect of private equity on low-cost carrier share and net income is larger where the airport serves a state-owned flag carrier. This fits a story where new owners break up cozy ties between the airport and the national airline.
+
+00:10:43.723 --> 00:11:00.085
+The last is state spin-outs. Many ordinary private operators began as state-owned firms and are still partly owned by governments. The weak results for ordinary private owners come mainly from these firms. Fully private buyers show no significant change.
+
+00:11:00.685 --> 00:11:13.549
+The authors are careful about scope. Airports are not randomly assigned, so results may not apply to every airport. But they argue the treated group matters, since these are the airports that actually get privatized.
+
+00:11:14.149 --> 00:11:26.437
+So the takeaway, in the authors' words. Privatization alone does not have a meaningful causal effect on airport performance. Government ownership is not clearly worse than ordinary private ownership.
+
+00:11:26.437 --> 00:11:44.208
+But private equity ownership raises efficiency, volume, and quality, and the gains seem to reach passengers and the local economy. They say the reason is a mix of strong profit incentives, access to capital, and arm's-length dealing in a setting where the state is deeply involved.
+
+00:11:44.208 --> 00:11:51.973
+They leave open whether other types of infrastructure behave the same way, and how these gains translate into returns for investors.
+
+00:11:52.573 --> 00:11:53.747
+Thanks for listening.

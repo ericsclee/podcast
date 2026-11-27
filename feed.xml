@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Airport Privatization (Howell, Jang, Kim &amp; Weisbach, 2026)</title>
+      <description>Overview of "All Clear for Takeoff: Evidence from Airports on the Effects of Infrastructure Privatization," Review of Financial Studies, 2026.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/howell-2026-airport-privatization/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "All Clear for Takeoff: Evidence from Airports on the Effects of Infrastructure Privatization," Review of Financial Studies, 2026.</p><p><a href="https://ericsclee.github.io/podcast/episodes/howell-2026-airport-privatization/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 27 Nov 2026 23:31:48 +0000</pubDate>
+      <guid isPermaLink="false">howell-2026-airport-privatization</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/howell-2026-airport-privatization/episode.mp3" length="5613120" type="audio/mpeg"/>
+      <itunes:duration>714</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/howell-2026-airport-privatization/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Dividend Recapitalizations in Private Equity (Bhardwaj, Gupta &amp; Howell, 2025)</title>
       <description>Overview of "Capital Structure and Firm Outcomes: Evidence from Dividend Recapitalizations in Private Equity," NBER Working Paper 33435, 2025. Not yet peer reviewed.
 
