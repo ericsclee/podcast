@@ -42,6 +42,10 @@ def main():
         dt = datetime.fromisoformat(meta["date"])
         secs = int(MP3(mp3).info.length)
         url = f"{base}/episodes/{slug}/episode.mp3"
+        transcript = ""
+        if (meta_path.parent / "episode.vtt").exists():
+            transcript = (f'\n      <podcast:transcript url="{base}/episodes/{slug}/episode.vtt" '
+                          f'type="text/vtt" language="en"/>')
         items.append((dt, f"""    <item>
       <title>{escape(meta['title'])}</title>
       <description>{escape(meta['description'])}</description>
@@ -49,12 +53,12 @@ def main():
       <guid isPermaLink="false">{escape(slug)}</guid>
       <enclosure url="{url}" length="{mp3.stat().st_size}" type="audio/mpeg"/>
       <itunes:duration>{secs}</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <itunes:explicit>false</itunes:explicit>{transcript}
     </item>"""))
     items.sort(key=lambda x: x[0], reverse=True)
 
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>{escape(SHOW['title'])}</title>
     <link>{base}/</link>

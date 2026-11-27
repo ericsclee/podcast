@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>Paper Briefings</title>
     <link>https://ericsclee.github.io/podcast/</link>
@@ -18,6 +18,7 @@
       <enclosure url="https://ericsclee.github.io/podcast/episodes/pilot-gupta-2024/episode.mp3" length="5388744" type="audio/mpeg"/>
       <itunes:duration>687</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/pilot-gupta-2024/episode.vtt" type="text/vtt" language="en"/>
     </item>
   </channel>
 </rss>

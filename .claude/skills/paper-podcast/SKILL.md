@@ -20,7 +20,7 @@ Run all commands from the project root.
 
 4. **Render.**
    `uv run --with kokoro-onnx --with soundfile --with numpy python tools/tts.py episodes/<slug>/script.txt episodes/<slug>/episode.mp3`
-   Default voice `af_heart`, normal speed. Takes about a minute. Target 10-15 minutes; a little over is fine. Do not speed up the audio to fit. If it is far outside the range, edit the script. If `models/` is missing, ask before re-downloading `kokoro-v1.0.onnx` and `voices-v1.0.bin` from the `thewh1teagle/kokoro-onnx` `model-files-v1.0` release.
+   Default voice `af_heart`, normal speed. Takes about a minute. It also writes a timed transcript `episodes/<slug>/episode.vtt` next to the MP3; `publish.py` commits it and the feed links it so Apple Podcasts shows a synced transcript. Never edit the VTT by hand; fix the script and re-render. Target 10-15 minutes; a little over is fine. Do not speed up the audio to fit. If it is far outside the range, edit the script. If `models/` is missing, ask before re-downloading `kokoro-v1.0.onnx` and `voices-v1.0.bin` from the `thewh1teagle/kokoro-onnx` `model-files-v1.0` release.
 
 5. **Send the MP3 to the user** with SendUserFile and wait for their feedback. They iterate on the script. When revising, keep older drafts as `script-v1.txt` and `episode-v1.mp3` (both are gitignored, so they stay local) and re-render.
 

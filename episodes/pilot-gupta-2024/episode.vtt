@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:16.299
+Today's paper is "Owner Incentives and Performance in Healthcare: Private Equity Investment in Nursing Homes," by Atul Gupta, Sabrina Howell, Constantine Yannelis, and Abhinav Gupta. It appeared in the Review of Financial Studies in twenty twenty-four.
+
+00:00:16.299 --> 00:00:24.085
+Think of this as the opening of a seminar: the question, the economics behind it, the literature, what they do, and what they find.
+
+00:00:24.685 --> 00:00:30.893
+Let's start with the question. When a private equity firm buys a nursing home, what happens to the patients?
+
+00:00:31.493 --> 00:00:49.349
+This matters because of the setting. Nursing homes are a market where the person receiving care is not the person paying. About seventy-five percent of revenue comes from Medicare and Medicaid. Those programs pay a fixed daily rate that does not depend on quality, and the rate is not negotiable.
+
+00:00:49.349 --> 00:00:53.808
+So a facility mostly decides who to admit and how much to spend on staff.
+
+00:00:54.408 --> 00:01:07.891
+The rates also differ a lot. Medicare pays about five hundred fifteen dollars a day for a short-stay patient. Medicaid pays about two hundred nine. The cost of treating one more patient is around one hundred sixty.
+
+00:01:07.891 --> 00:01:26.344
+So a Medicare short-stay patient is very profitable, and a Medicaid long-stay patient barely covers cost. Add the fact that nursing homes have high fixed costs, so filling beds matters, and that nursing staff are about half of operating costs. Margins are thin, around one to two percent.
+
+00:01:26.944 --> 00:01:30.592
+Now drop a private equity owner into this. There are two views.
+
+00:01:31.192 --> 00:01:49.475
+The optimistic view comes from the broader literature on buyouts. That work generally finds that private equity improves how firms are run. Targets become more efficient, management gets better, and firms that were short of capital can invest. Some studies even find better product quality or safety.
+
+00:01:49.475 --> 00:01:52.333
+Industry reports made the same claim for healthcare.
+
+00:01:52.933 --> 00:02:07.440
+The pessimistic view comes from the economics of quality that is hard to observe. If buyers can't see quality, and the government pays regardless, then an owner with strong profit incentives has reason to cut costs where nobody is looking.
+
+00:02:07.440 --> 00:02:20.731
+Nursing home residents are especially exposed, because many have cognitive decline, and families rarely change facilities based on quality ratings. So the same strengths that help in other industries might hurt here.
+
+00:02:21.331 --> 00:02:24.040
+The authors lay out four specific mechanisms.
+
+00:02:24.640 --> 00:02:39.296
+First, implicit contracts. A long-time owner may have an unspoken deal with its community and regulators: provide decent care, keep the subsidy. A new owner with no ties to those stakeholders has less reason to keep that deal.
+
+00:02:39.896 --> 00:02:51.117
+Second, subsidy and opacity. Because the payer is the government and quality is hard to see, demand barely responds to quality. So there's little market penalty for cutting care.
+
+00:02:51.717 --> 00:03:09.488
+Third, debt. Buyouts are financed mostly with debt, so interest payments take up cash. And private equity firms often sell the buildings and have the nursing home pay rent, which pulls cash out early and makes the facility more fragile. The paper's example is HCR ManorCare.
+
+00:03:09.488 --> 00:03:19.941
+Carlyle bought it in two thousand seven for about six billion dollars, mostly debt, sold the real estate four years later, and the chain went bankrupt in twenty eighteen.
+
+00:03:20.541 --> 00:03:28.285
+Fourth, time horizon. Funds typically hold an investment for three to seven years, so there's pressure toward short-term returns.
+
+00:03:28.885 --> 00:03:42.325
+There's also one more piece of economics that shapes the empirical work. After a buyout, the patients who are admitted look healthier. They are less likely to have dementia or depression, and need less help with daily activities.
+
+00:03:42.325 --> 00:03:59.008
+Those are the expensive patients, and Medicare's payment rules at the time rewarded therapy minutes and did not compensate well for complexity. So private equity homes may be picking their patients. That matters because a healthier patient mix would make a home look better than it is.
+
+00:03:59.608 --> 00:04:02.595
+Now the literature. I'd group it into four strands.
+
+00:04:03.195 --> 00:04:17.787
+The first is private equity and firm performance. Most of it finds gains in productivity, management, and returns, in industries with competitive markets and little government funding. A smaller set looks at quality and consumers.
+
+00:04:17.787 --> 00:04:31.611
+The authors' own earlier work on for-profit colleges finds that when the customer is subsidized and quality is murky, investor and customer interests can diverge. This paper is the healthcare version of that idea.
+
+00:04:32.211 --> 00:04:47.016
+The second is theory on ownership and quality that can't be contracted on. The classic point is that when quality is hard to measure, profit-driven owners tend to cut it, and that for-profit, nonprofit, and public ownership make different trade-offs.
+
+00:04:47.616 --> 00:05:03.531
+The third is health economics on nursing homes. It treats staffing as the main driver of quality. It shows that payment design matters a great deal, that facilities pick patients when payment rules let them, and that demand barely responds to report cards.
+
+00:05:04.131 --> 00:05:16.547
+The fourth is earlier work on private equity in nursing homes specifically. That literature is thin. It relies on a few deals, a few states, or survey data, and rarely looks at patient outcomes.
+
+00:05:16.547 --> 00:05:31.459
+It finds mixed things: some lower staffing, some no change in quality, some benefits in competitive markets. This paper's contribution is scale and outcome: a national sample over nearly two decades, and mortality as the main measure.
+
+00:05:32.059 --> 00:05:33.275
+So what do they do?
+
+00:05:33.875 --> 00:05:42.045
+The data are Medicare claims linked to a list of private equity deals. They cover about twelve thousand four hundred for-profit nursing homes.
+
+00:05:42.045 --> 00:05:56.787
+Of those, one thousand six hundred seventy-four were bought by private equity, across one hundred twenty-eight deals, between two thousand four and two thousand fifteen. The patient sample is about four point two million short-stay Medicare patients.
+
+00:05:56.787 --> 00:06:01.864
+The main outcome is whether a patient dies during the stay or within ninety days after.
+
+00:06:02.464 --> 00:06:04.256
+There are two empirical pieces.
+
+00:06:04.856 --> 00:06:19.064
+The first is a difference-in-differences design, using the timing of buyouts across facilities. They compare a facility to itself before and after the deal, and to other facilities in the same region and year. It's staggered, not stacked.
+
+00:06:19.064 --> 00:06:34.637
+Because deals happen at different times, they also report estimators designed for staggered timing, and the results hold. The authors argue validity from flat pre-trends in event studies and from a placebo where they move the deal three years earlier and find nothing.
+
+00:06:35.237 --> 00:06:48.827
+The second piece is an instrumental variable, because of the patient selection problem. The instrument is differential distance: how much closer a patient's home is to the nearest private equity home than to the nearest other home.
+
+00:06:48.827 --> 00:06:58.555
+People tend to go to nearby facilities, so this shifts who ends up in a private equity home. The authors argue it's valid for two reasons. The first stage is strong.
+
+00:06:58.555 --> 00:07:13.083
+And patients living nearer or farther from private equity homes look nearly identical on age, health conditions, and their health at admission. They also include facility fixed effects, so they aren't just comparing different kinds of facilities.
+
+00:07:13.683 --> 00:07:14.792
+Now the results.
+
+00:07:15.392 --> 00:07:31.221
+With the simple comparison, going to a private equity home raises mortality by about three tenths of a percentage point, which is about two percent of the average. With the instrument, the effect is about two percentage points, which is eleven percent of the average.
+
+00:07:31.221 --> 00:07:46.005
+That's large, and larger than the simple estimate. That fits the selection story: the simple comparison is biased down because homes admit healthier patients. The effect appears within fifteen days of discharge and holds out to a year.
+
+00:07:46.605 --> 00:07:59.043
+Spending also goes up. Medicare spending per stay rises about eight percent, and including the following ninety days about six percent. So these homes aren't saving the government money while cutting care.
+
+00:07:59.643 --> 00:08:13.915
+The authors translate the mortality effect into about twenty-two thousand five hundred extra deaths over the twelve-year sample. They put that at around one hundred seventy-two thousand life-years lost, worth roughly twenty-two billion dollars.
+
+00:08:14.515 --> 00:08:32.968
+An important point is who is affected. The instrument identifies the effect for patients who go to a private equity home because it's closest. These patients may be more vulnerable and less able to shop around. So the authors use a marginal treatment effects analysis to ask about other patients.
+
+00:08:32.968 --> 00:08:50.611
+They find the average effect across patients is similar, about two point three percentage points. But the effect varies. Patients most likely to end up in a private equity home just because of distance are hurt most, and patients least likely to go there are, if anything, slightly better off.
+
+00:08:50.611 --> 00:08:54.643
+The authors read this as evidence that information frictions matter.
+
+00:08:55.243 --> 00:09:12.075
+They also find the effect is concentrated among lower-risk patients, shorter stays, and patients later discharged to a hospital. And private equity homes keep short-stay patients longer. That fits the payment story, because Medicare pays in full for the first twenty days.
+
+00:09:12.675 --> 00:09:25.155
+They also rule out that this is just corporatization, meaning chains getting bigger. The effect holds when they focus on large chains whose size didn't change, so it's about who owns the facility, not scale.
+
+00:09:25.755 --> 00:09:29.189
+Now the mechanisms, which they study at the facility level.
+
+00:09:29.789 --> 00:09:38.131
+Quality ratings fall after buyouts, and they fall most in homes that depend more on Medicare revenue. That matches the subsidy idea.
+
+00:09:38.731 --> 00:09:51.808
+Staffing is the clearest channel. Hours from nursing assistants and licensed practical nurses, the frontline staff, drop by about three percent. But registered nurse hours rise by about ten percent.
+
+00:09:51.808 --> 00:10:07.488
+So facilities shift toward the nurses that regulators watch and the sickest patients need, and away from the frontline staff that help with moving, pain, and hygiene. That's consistent with the finding that low-risk patients bear most of the mortality effect.
+
+00:10:07.488 --> 00:10:11.499
+Patient well-being measures like mobility and pain also get worse.
+
+00:10:12.099 --> 00:10:28.824
+Then finances. Reported net income and revenue don't change. But the line items tied to the private equity playbook do. Management fees go up. Rent payments go up by about seventy-seven percent. Interest expense goes up by about two hundred twenty-four percent.
+
+00:10:28.824 --> 00:10:45.976
+So value flows to the owner through fees, rent, and interest rather than through reported profit. The quality effects are also larger when the home carried more debt at the start and when the buyer is a healthcare-specialist fund, which supports the leverage and operating-playbook stories.
+
+00:10:46.576 --> 00:11:00.101
+One last result. Admissions at these homes go up about three percent, but there is no change in total admissions in the local market. So private equity homes are taking patients from other homes, not expanding access.
+
+00:11:00.701 --> 00:11:17.491
+The takeaway, in the authors' words, is that high-powered profit incentives are not automatically good. When the payer is the government, quality is hard to see, and payment doesn't reward outcomes, a very effective profit-maximizer can end up making patients worse off.
+
+00:11:17.491 --> 00:11:25.235
+The policy direction they point to is not banning deals. It's changing payments so that owners are rewarded for patient outcomes.
+
+00:11:25.835 --> 00:11:27.008
+Thanks for listening.

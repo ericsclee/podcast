@@ -42,7 +42,9 @@ def main():
 
     run("uv", "run", "--with", "mutagen", "python", "tools/build_feed.py", "--base-url", BASE_URL)
 
-    run("git", "add", f"episodes/{a.slug}/episode.mp3", f"episodes/{a.slug}/meta.json", "feed.xml")
+    files = [f"episodes/{a.slug}/{n}" for n in ("episode.mp3", "episode.vtt", "meta.json")
+             if (ep / n).exists()]
+    run("git", "add", *files, "feed.xml")
     run("git", "commit", "-m",
         f"Add episode: {a.title}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>")
     run("git", "push")
