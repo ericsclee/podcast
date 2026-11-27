@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Private Equity, Products, and Consumers (Fracassi, Previtero &amp; Sheen)</title>
+      <description>Overview of "Barbarians at the Store? Private Equity, Products, and Consumers." How private equity buyouts of consumer-goods makers change prices and product variety. Based on the working paper dated December 2019.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/fracassi-2021-barbarians/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Barbarians at the Store? Private Equity, Products, and Consumers." How private equity buyouts of consumer-goods makers change prices and product variety. Based on the working paper dated December 2019.</p><p><a href="https://ericsclee.github.io/podcast/episodes/fracassi-2021-barbarians/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 27 Nov 2026 23:29:55 +0000</pubDate>
+      <guid isPermaLink="false">fracassi-2021-barbarians</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/fracassi-2021-barbarians/episode.mp3" length="5216760" type="audio/mpeg"/>
+      <itunes:duration>665</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/fracassi-2021-barbarians/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Private Equity in Higher Education (Eaton, Howell &amp; Yannelis, 2020)</title>
       <description>Overview of "When Investor Incentives and Consumer Interests Diverge: Private Equity in Higher Education," Review of Financial Studies, 2020. What happens to students, prices, and outcomes when private equity buys for-profit colleges.
 
