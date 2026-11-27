@@ -27,6 +27,32 @@ SHOW = {
 }
 
 
+PAGE = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<style>
+:root {{ color-scheme: light dark; }}
+body {{ font: 18px/1.6 -apple-system, system-ui, sans-serif; max-width: 40rem;
+       margin: 0 auto; padding: 1.5rem 16px 4rem; }}
+h1 {{ font-size: 1.4rem; line-height: 1.3; }}
+p.note {{ opacity: .7; font-size: .9rem; }}
+</style></head><body>
+<h1>{title}</h1>
+<p class="note">Narration script, as spoken in the episode.</p>
+{body}
+</body></html>
+"""
+
+
+def write_script_page(ep_dir, meta):
+    paras = [p.strip() for p in (ep_dir / "script.txt").read_text().split("\n\n") if p.strip()]
+    body = "\n".join(f"<p>{escape(p)}</p>" for p in paras)
+    out = ep_dir / "script.html"
+    out.write_text(PAGE.format(title=escape(meta["title"]), body=body))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base-url", required=True)
@@ -42,13 +68,22 @@ def main():
         dt = datetime.fromisoformat(meta["date"])
         secs = int(MP3(mp3).info.length)
         url = f"{base}/episodes/{slug}/episode.mp3"
+        notes_text = meta["description"]
+        notes_html = f"<p>{escape(meta['description'])}</p>"
+        script_txt = meta_path.parent / "script.txt"
+        if script_txt.exists():
+            page = write_script_page(meta_path.parent, meta)
+            link = f"{base}/episodes/{slug}/{page.name}"
+            notes_text += f"\n\nRead the script: {link}"
+            notes_html += f'<p><a href="{link}">Read the script</a></p>'
         transcript = ""
         if (meta_path.parent / "episode.vtt").exists():
             transcript = (f'\n      <podcast:transcript url="{base}/episodes/{slug}/episode.vtt" '
                           f'type="text/vtt" language="en"/>')
         items.append((dt, f"""    <item>
       <title>{escape(meta['title'])}</title>
-      <description>{escape(meta['description'])}</description>
+      <description>{escape(notes_text)}</description>
+      <content:encoded><![CDATA[{notes_html}]]></content:encoded>
       <pubDate>{format_datetime(dt)}</pubDate>
       <guid isPermaLink="false">{escape(slug)}</guid>
       <enclosure url="{url}" length="{mp3.stat().st_size}" type="audio/mpeg"/>
@@ -58,7 +93,7 @@ def main():
     items.sort(key=lambda x: x[0], reverse=True)
 
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>{escape(SHOW['title'])}</title>
     <link>{base}/</link>

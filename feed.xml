@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Paper Briefings</title>
     <link>https://ericsclee.github.io/podcast/</link>
@@ -13,7 +13,10 @@
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Private Equity in Nursing Homes (Gupta, Howell, Yannelis &amp; Gupta, 2024)</title>
-      <description>Overview of "Owner Incentives and Performance in Healthcare: Private Equity Investment in Nursing Homes," Review of Financial Studies, 2024. The question, the economics, the literature, the empirical approach, and the main findings.</description>
+      <description>Overview of "Owner Incentives and Performance in Healthcare: Private Equity Investment in Nursing Homes," Review of Financial Studies, 2024. The question, the economics, the literature, the empirical approach, and the main findings.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/pilot-gupta-2024/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Owner Incentives and Performance in Healthcare: Private Equity Investment in Nursing Homes," Review of Financial Studies, 2024. The question, the economics, the literature, the empirical approach, and the main findings.</p><p><a href="https://ericsclee.github.io/podcast/episodes/pilot-gupta-2024/script.html">Read the script</a></p>]]></content:encoded>
       <pubDate>Fri, 27 Nov 2026 20:00:00 +0000</pubDate>
       <guid isPermaLink="false">pilot-gupta-2024</guid>
       <enclosure url="https://ericsclee.github.io/podcast/episodes/pilot-gupta-2024/episode.mp3" length="5388744" type="audio/mpeg"/>

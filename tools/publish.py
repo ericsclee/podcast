@@ -42,7 +42,7 @@ def main():
 
     run("uv", "run", "--with", "mutagen", "python", "tools/build_feed.py", "--base-url", BASE_URL)
 
-    files = [f"episodes/{a.slug}/{n}" for n in ("episode.mp3", "episode.vtt", "meta.json")
+    files = [f"episodes/{a.slug}/{n}" for n in ("episode.mp3", "episode.vtt", "script.html", "meta.json")
              if (ep / n).exists()]
     run("git", "add", *files, "feed.xml")
     run("git", "commit", "-m",
