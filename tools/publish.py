@@ -44,7 +44,7 @@ def main():
 
     files = [f"episodes/{a.slug}/{n}" for n in ("episode.mp3", "episode.vtt", "script.html", "meta.json")
              if (ep / n).exists()]
-    run("git", "add", *files, "feed.xml")
+    run("git", "add", *files, "feed.xml", "index.html")
     run("git", "commit", "-m",
         f"Add episode: {a.title}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>")
     run("git", "push")

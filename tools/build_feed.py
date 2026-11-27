@@ -45,6 +45,33 @@ p.note {{ opacity: .7; font-size: .9rem; }}
 """
 
 
+HOME = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Briefings</title>
+<style>
+:root {{ color-scheme: light dark; }}
+body {{ font: 18px/1.6 -apple-system, system-ui, sans-serif; max-width: 40rem;
+       margin: 0 auto; padding: 2rem 16px 4rem; }}
+h1 {{ font-size: 1.8rem; margin-bottom: .2rem; }}
+h2 {{ font-size: 1.2rem; margin-top: 2.5rem; }}
+ul {{ list-style: none; padding: 0; }}
+li {{ margin: 0 0 1.8rem; }}
+li p {{ margin: .3rem 0; }}
+.date {{ display: block; opacity: .65; font-size: .85rem; }}
+.links {{ font-size: .95rem; }}
+</style></head><body>
+<h1>Paper Briefings</h1>
+<p>Hi, I'm Eric Lee, a PhD student in finance. This is my AI-powered podcast to quickly listen to summaries of academic papers that I am interested in.</p>
+<h2>Episodes</h2>
+<ul>
+{episodes}
+</ul>
+<p class="links"><a href="feed.xml">RSS feed</a></p>
+</body></html>
+"""
+
+
 def write_script_page(ep_dir, meta):
     paras = [p.strip() for p in (ep_dir / "script.txt").read_text().split("\n\n") if p.strip()]
     body = "\n".join(f"<p>{escape(p)}</p>" for p in paras)
@@ -58,7 +85,7 @@ def main():
     ap.add_argument("--base-url", required=True)
     base = ap.parse_args().base_url.rstrip("/")
 
-    items = []
+    items, rows = [], []
     for meta_path in sorted((ROOT / "episodes").glob("*/meta.json")):
         mp3 = meta_path.parent / "episode.mp3"
         if not mp3.exists():
@@ -72,10 +99,13 @@ def main():
         notes_html = f"<p>{escape(meta['description'])}</p>"
         script_txt = meta_path.parent / "script.txt"
         if script_txt.exists():
-            page = write_script_page(meta_path.parent, meta)
-            link = f"{base}/episodes/{slug}/{page.name}"
+            write_script_page(meta_path.parent, meta)  # script.txt is local-only; page is committed
+        has_page = (meta_path.parent / "script.html").exists()
+        if has_page:
+            link = f"{base}/episodes/{slug}/script.html"
             notes_text += f"\n\nRead the script: {link}"
             notes_html += f'<p><a href="{link}">Read the script</a></p>'
+        rows.append((dt, meta, slug, has_page))
         transcript = ""
         if (meta_path.parent / "episode.vtt").exists():
             transcript = (f'\n      <podcast:transcript url="{base}/episodes/{slug}/episode.vtt" '
@@ -110,7 +140,21 @@ def main():
 </rss>
 """
     (ROOT / "feed.xml").write_text(xml)
-    print(f"wrote feed.xml with {len(items)} episode(s)")
+
+    rows.sort(key=lambda r: r[0], reverse=True)
+    lis = []
+    for dt, meta, slug, has_script in rows:
+        links = [f'<a href="episodes/{slug}/episode.mp3">Listen</a>']
+        if has_script:
+            links.append(f'<a href="episodes/{slug}/script.html">Read the script</a>')
+        lis.append(
+            f"<li><strong>{escape(meta['title'])}</strong>"
+            f"<span class=\"date\">{dt.strftime('%B %-d, %Y')}</span>"
+            f"<p>{escape(meta['description'])}</p>"
+            f"<p class=\"links\">{' · '.join(links)}</p></li>"
+        )
+    (ROOT / "index.html").write_text(HOME.format(episodes="\n".join(lis)))
+    print(f"wrote feed.xml and index.html with {len(items)} episode(s)")
 
 
 if __name__ == "__main__":
