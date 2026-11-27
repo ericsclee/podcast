@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Private Equity in Higher Education (Eaton, Howell &amp; Yannelis, 2020)</title>
+      <description>Overview of "When Investor Incentives and Consumer Interests Diverge: Private Equity in Higher Education," Review of Financial Studies, 2020. What happens to students, prices, and outcomes when private equity buys for-profit colleges.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/eaton-2020-pe-highered/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "When Investor Incentives and Consumer Interests Diverge: Private Equity in Higher Education," Review of Financial Studies, 2020. What happens to students, prices, and outcomes when private equity buys for-profit colleges.</p><p><a href="https://ericsclee.github.io/podcast/episodes/eaton-2020-pe-highered/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 27 Nov 2026 23:29:21 +0000</pubDate>
+      <guid isPermaLink="false">eaton-2020-pe-highered</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/eaton-2020-pe-highered/episode.mp3" length="5685840" type="audio/mpeg"/>
+      <itunes:duration>718</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/eaton-2020-pe-highered/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Private Equity in Nursing Homes (Gupta, Howell, Yannelis &amp; Gupta, 2024)</title>
       <description>Overview of "Owner Incentives and Performance in Healthcare: Private Equity Investment in Nursing Homes," Review of Financial Studies, 2024. The question, the economics, the literature, the empirical approach, and the main findings.
 

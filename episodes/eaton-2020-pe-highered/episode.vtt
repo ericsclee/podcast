@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.616
+Today's paper is "When Investor Incentives and Consumer Interests Diverge: Private Equity in Higher Education," by Charlie Eaton, Sabrina Howell, and Constantine Yannelis. It appeared in the Review of Financial Studies in twenty twenty.
+
+00:00:15.616 --> 00:00:23.403
+Think of this as the opening of a seminar: the question, the economics behind it, the literature, what they do, and what they find.
+
+00:00:24.003 --> 00:00:32.472
+Let's start with the question. When a private equity firm buys a for-profit college, what happens to the school, to the students, and to the taxpayer?
+
+00:00:33.072 --> 00:00:44.955
+The reason this is interesting is the setting. We know a lot about how private equity creates value in competitive industries. But some of the industries where private equity has grown most are different.
+
+00:00:44.955 --> 00:00:59.653
+Health care, education, defense, and infrastructure all have heavy government subsidy and products that are hard to judge. The authors ask whether value for the owner still goes hand in hand with value for the customer in that kind of setting.
+
+00:01:00.253 --> 00:01:12.093
+So let me describe the setting. For-profit colleges enroll about one point two million students. They draw more disadvantaged students than community colleges, which are their closest comparison.
+
+00:01:12.093 --> 00:01:18.301
+And in twenty eleven, the last year with the data, they accounted for about forty percent of student loan defaults.
+
+00:01:18.901 --> 00:01:32.000
+Now think about how the money flows. About ninety percent of a for-profit school's revenue comes from public sources, mostly federal grants and loans. In fact the law caps federal aid at ninety percent of revenue.
+
+00:01:32.000 --> 00:01:46.357
+Because of those programs, a salesperson can tell a low-income student that school costs nothing up front. The school gets paid at the start of the term. That payment has little to do with whether the student graduates or earns a good wage.
+
+00:01:46.357 --> 00:01:54.421
+And because the government guarantees the loans, the school is indifferent to whether a student later defaults. The taxpayer bears that cost.
+
+00:01:55.021 --> 00:02:12.557
+Quality is also very hard to observe. Students are poorly informed about their own ability, about the school, and about what graduates earn. One study the authors cite finds that students applying to low-earning programs overestimate graduate earnings by about one hundred percent.
+
+00:02:12.557 --> 00:02:22.861
+So the reputation cost of delivering a poor education is low. Meanwhile, rolling admissions mean a school can replace a dropout with a new recruit quite quickly.
+
+00:02:23.461 --> 00:02:40.080
+That sets up the economic idea. In competitive industries, private equity creates value through three channels the literature has documented. First, relaxing financial constraints. Second, better operations and management. Third, better technology.
+
+00:02:40.080 --> 00:02:53.861
+In those settings, these channels can help both the owner and the customer. But there is a fourth channel from older work on takeovers: breaching implicit contracts. A long-time owner makes unspoken commitments to stakeholders.
+
+00:02:53.861 --> 00:03:03.909
+Here the deal was roughly this: in return for federal money, we will give students a valuable education. A new owner has no relationship behind those promises.
+
+00:03:03.909 --> 00:03:19.013
+Private equity managers also have a profit-sharing compensation structure, they use a lot of debt, they plan to exit within a few years, and they bear little of the long-term cost if the school's reputation suffers. So they may be more willing to break the deal.
+
+00:03:19.013 --> 00:03:24.432
+The authors' claim is that in a subsidized, opaque industry, this fourth channel dominates.
+
+00:03:25.032 --> 00:03:28.061
+Now the literature, which I'd group into four strands.
+
+00:03:28.661 --> 00:03:40.992
+The first is on private equity and firm performance. It mostly finds that buyouts raise efficiency, management quality, and value. The second looks at what happens to stakeholders other than owners.
+
+00:03:40.992 --> 00:03:56.544
+In competitive consumer sectors like restaurants and retail, customers seem to benefit, while work on takeovers argues that gains can come from transferring value away from workers and other partners. The third is the work on for-profit colleges.
+
+00:03:56.544 --> 00:04:12.053
+It finds that these schools have lower returns than community colleges, that students are poor forecasters of their earnings, and that schools raise tuition when federal aid expands. The fourth is on ownership and incentives in health care, where the results are mixed.
+
+00:04:12.053 --> 00:04:21.205
+This paper brings the first strand together with the third. The authors say theirs is the first study of private equity in a heavily subsidized industry.
+
+00:04:21.805 --> 00:04:39.256
+Now the data. The authors build a new data set by tracing the ownership history of every for-profit college eligible for federal aid, from nineteen eighty-seven through twenty sixteen. They find eighty-eight private equity deals. Those deals touch nine hundred ninety-four schools.
+
+00:04:39.256 --> 00:04:51.821
+Of these, three hundred thirty-nine schools were owned by the targets at the time of the deals, two hundred eighteen were acquired later by the private equity owner, and four hundred thirty-seven were newly established afterward.
+
+00:04:51.821 --> 00:05:02.253
+School and student outcomes come mainly from federal education databases. Student loan repayment and earnings come from Treasury tax records linked to borrowers.
+
+00:05:02.853 --> 00:05:13.968
+A fun example is Florida Career College. A private equity firm bought it in two thousand four for fifty-three million dollars, when it had four campuses and twenty-five hundred students.
+
+00:05:13.968 --> 00:05:28.837
+It added three campuses, grew to four thousand students, and sold in two thousand seven for one hundred ninety-two million dollars. That same year, federal investigators found employees producing fraudulent high school diplomas for applicants.
+
+00:05:29.437 --> 00:05:45.245
+The empirical approach has three parts. First, plots of outcomes around the buyout year for schools that were bought. Second, regressions with school and year fixed effects, which is a difference-in-differences style comparison of schools before and after buyouts.
+
+00:05:45.245 --> 00:05:59.453
+Third, a matching estimator that compares bought schools to similar for-profits. The authors are explicit that none of these has the rigor of an experiment, but they argue that three different methods giving the same answer is strong evidence.
+
+00:05:59.453 --> 00:06:07.155
+For validity, they point to the event plots, which show no meaningful trends before the buyout and sharp breaks right at the buyout year.
+
+00:06:07.755 --> 00:06:09.909
+Now the results, starting with the money.
+
+00:06:10.509 --> 00:06:27.619
+After a buyout, tuition per student rises by about sixteen hundred dollars, relative to a mean of about ninety-five hundred, and the matching estimate is higher at about twenty-one hundred. Loans per borrower rise by about five hundred eighty dollars, which is twelve percent of the mean.
+
+00:06:27.619 --> 00:06:37.197
+Federal grants per student rise by about eight hundred dollars. Profits rise by about seventy-seven percent. Enrollment rises by about forty percent.
+
+00:06:37.197 --> 00:06:50.381
+And the share of revenue coming from federal aid programs rises from sixty to seventy percent before the buyout to nearly eighty percent six years later, with private equity schools clustering just under the legal cap.
+
+00:06:50.981 --> 00:07:08.731
+To test whether this is really about capturing aid, the authors use a policy change. In two thousand seven, Congress raised federal student loan limits for the first time since nineteen ninety-three. They ask whether private equity-owned schools responded more than other for-profits. They did.
+
+00:07:08.731 --> 00:07:25.029
+Borrowing rose by at least eight hundred dollars more at private equity schools, about ten percent of the mean. And tuition rose by about as much as borrowing. That is the pattern you would expect if schools raise prices to capture whatever credit the government makes available.
+
+00:07:25.029 --> 00:07:36.912
+The trends before two thousand seven were parallel, and the authors say that supports the design. They call this rent seeking: it raises profit and is not in the interest of students or taxpayers.
+
+00:07:37.512 --> 00:07:51.891
+Now student outcomes. After a buyout, the graduation rate falls by about six percentage points, thirteen percent of the mean. The share of students making any loan repayment three years out falls by three and a half percentage points.
+
+00:07:51.891 --> 00:08:04.776
+And earnings six years after leaving school fall by about six percent. These effects show up immediately, which makes sense because most programs last only one year, and operational changes can come quickly.
+
+00:08:05.376 --> 00:08:21.675
+Here the authors consider two alternative explanations. One is selection: private equity picked schools already on a downward path. They say the lack of pre-trends makes it unlikely to be the whole story, though they admit private equity does not buy schools at random.
+
+00:08:21.675 --> 00:08:38.101
+In fact, it targets larger, more profitable schools in areas with many students and few competitors. The other is student composition: maybe the students changed. They note that controlling for demographics barely changes the results. And they use a cohort test.
+
+00:08:38.101 --> 00:08:53.909
+Students already enrolled in a two-year program when the buyout happened were not selected by the new owner. These partially treated cohorts still see graduation rates fall by three point six percentage points, and repayment rates fall by five point four.
+
+00:08:53.909 --> 00:09:04.491
+The authors say that means the new owner's operations, not the student body, are behind the decline. They are careful to note they cannot fully rule out other explanations.
+
+00:09:05.091 --> 00:09:09.613
+So what do private equity owners do differently? The authors look at six areas.
+
+00:09:10.213 --> 00:09:28.219
+First, education inputs. Full-time faculty per one hundred students falls by about point four five, from a mean of about five point three. The share of spending on instruction falls by about three percentage points. And schools whose inputs fell the most saw the biggest drops in graduation.
+
+00:09:28.819 --> 00:09:46.013
+Second, sales. Private equity-owned schools put over seven percent of employees in sales. Other for-profits put four percent, and public and nonprofit schools less than one percent. That helps explain the puzzle of rising enrollment despite higher prices and worse outcomes.
+
+00:09:46.013 --> 00:10:02.611
+Marketing, not quality, is attracting students. The authors also find the likelihood of a school's first law enforcement action rises sharply after a buyout. Private equity schools are four percent of school-years in the data, but fifty-eight percent of first actions.
+
+00:10:02.611 --> 00:10:08.392
+Most are about recruiting practices and misleading claims about loans, graduation, and jobs.
+
+00:10:08.992 --> 00:10:19.275
+Third, management. The chance of a change in the chief executive within three years rises by about five percentage points, about fifty percent more than the base rate.
+
+00:10:19.875 --> 00:10:34.168
+Fourth, online education. One might think private equity cut faculty because schools moved online. The authors find only a small effect on becoming mostly online, and the results hold when online schools are dropped.
+
+00:10:34.768 --> 00:10:42.256
+Fifth, program cuts. Schools do not cut degree programs after buyouts, so that cannot explain the fall in graduation.
+
+00:10:42.856 --> 00:10:56.339
+And sixth, who is the new student? The authors find suggestive evidence that the additional enrollment is drawn from community colleges, which tend to have better returns. So the new students are probably not better off.
+
+00:10:56.939 --> 00:11:13.941
+One last check. Is this just about private equity, or just about chain ownership? When independent schools are bought by ordinary chains, the effects are smaller. The authors read this as a hierarchy of incentives: the more high-powered the owner, the worse the student outcomes.
+
+00:11:13.941 --> 00:11:19.851
+Effects also do not depend on whether the firm specializes in education, or on its fund performance.
+
+00:11:20.451 --> 00:11:27.832
+The authors also give a caveat. They do not do a full welfare analysis, and they cannot rule out that some students benefit.
+
+00:11:28.432 --> 00:11:45.285
+Their takeaway is this. Private equity buyouts raise profits, but in a subsidized industry with opaque quality, owners can do that by capturing government aid and cutting what students receive. Maximizing value does not necessarily improve consumer outcomes.
+
+00:11:45.285 --> 00:11:55.803
+They suggest that better subsidy design could realign incentives, and they say their findings may matter for other heavily subsidized sectors where private equity is active.
+
+00:11:56.403 --> 00:11:57.576
+Thanks for listening.
