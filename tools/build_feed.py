@@ -58,7 +58,7 @@ def main():
     items.sort(key=lambda x: x[0], reverse=True)
 
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>{escape(SHOW['title'])}</title>
     <link>{base}/</link>
@@ -68,7 +68,8 @@ def main():
     <itunes:image href="{base}/cover.png"/>
     <itunes:category text="{SHOW['category']}"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
 {chr(10).join(x[1] for x in items)}
   </channel>
 </rss>
