@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Sources of Value Creation in Private Equity Buyouts of Private Firms (Cohn, Hotchkiss &amp; Towery, 2022)</title>
+      <description>Overview of "Sources of Value Creation in Private Equity Buyouts of Private Firms," Review of Finance, 2022. Where operating gains come from when private equity buys privately held companies.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/cohn-2022-value-creation/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Sources of Value Creation in Private Equity Buyouts of Private Firms," Review of Finance, 2022. Where operating gains come from when private equity buys privately held companies.</p><p><a href="https://ericsclee.github.io/podcast/episodes/cohn-2022-value-creation/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 17:35:18 +0000</pubDate>
+      <guid isPermaLink="false">cohn-2022-value-creation</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/cohn-2022-value-creation/episode.mp3" length="4981224" type="audio/mpeg"/>
+      <itunes:duration>631</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/cohn-2022-value-creation/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Private Equity Buyouts and Workplace Safety (Cohn, Nestoriak &amp; Wardlaw, 2021)</title>
       <description>Overview of "Private Equity Buyouts and Workplace Safety," Review of Financial Studies, 2021. What happens to injury rates and workplace safety at establishments after a private equity buyout.
 
