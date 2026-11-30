@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Private Equity Portfolio Company Fees (Phalippou, Rauch &amp; Umber, 2018)</title>
+      <description>Overview of "Private equity portfolio company fees," Journal of Financial Economics, 2018. The monitoring and transaction fees that private equity firms charge the companies they own.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/phalippou-2018-portfolio-fees/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Private equity portfolio company fees," Journal of Financial Economics, 2018. The monitoring and transaction fees that private equity firms charge the companies they own.</p><p><a href="https://ericsclee.github.io/podcast/episodes/phalippou-2018-portfolio-fees/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 17:38:01 +0000</pubDate>
+      <guid isPermaLink="false">phalippou-2018-portfolio-fees</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/phalippou-2018-portfolio-fees/episode.mp3" length="5435016" type="audio/mpeg"/>
+      <itunes:duration>686</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/phalippou-2018-portfolio-fees/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>The Economics of Private Equity Funds (Metrick &amp; Yasuda, 2010)</title>
       <description>Overview of "The Economics of Private Equity Funds," Review of Financial Studies, 2010. How fee contracts in venture capital and buyout funds translate into revenue for fund managers.
 
