@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Private Equity, Products, and Consumers (Fracassi, Previtero &amp; Sheen, 2022)</title>
+      <description>Overview of "Barbarians at the Store? Private Equity, Products, and Consumers," Journal of Finance, 2022. How private equity buyouts of consumer-goods makers change prices, product variety, and sales.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/fracassi-2022-barbarians/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Barbarians at the Store? Private Equity, Products, and Consumers," Journal of Finance, 2022. How private equity buyouts of consumer-goods makers change prices, product variety, and sales.</p><p><a href="https://ericsclee.github.io/podcast/episodes/fracassi-2022-barbarians/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 17:33:41 +0000</pubDate>
+      <guid isPermaLink="false">fracassi-2022-barbarians</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/fracassi-2022-barbarians/episode.mp3" length="4885944" type="audio/mpeg"/>
+      <itunes:duration>620</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/fracassi-2022-barbarians/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Airport Privatization (Howell, Jang, Kim &amp; Weisbach, 2026)</title>
       <description>Overview of "All Clear for Takeoff: Evidence from Airports on the Effects of Infrastructure Privatization," Review of Financial Studies, 2026.
 
@@ -49,19 +62,6 @@ Read the script: https://ericsclee.github.io/podcast/episodes/ewens-2023-pe-jour
       <itunes:duration>630</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/ewens-2023-pe-journalism/episode.vtt" type="text/vtt" language="en"/>
-    </item>
-    <item>
-      <title>Private Equity, Products, and Consumers (Fracassi, Previtero &amp; Sheen)</title>
-      <description>Overview of "Barbarians at the Store? Private Equity, Products, and Consumers." How private equity buyouts of consumer-goods makers change prices and product variety. Based on the working paper dated December 2019.
-
-Read the script: https://ericsclee.github.io/podcast/episodes/fracassi-2021-barbarians/script.html</description>
-      <content:encoded><![CDATA[<p>Overview of "Barbarians at the Store? Private Equity, Products, and Consumers." How private equity buyouts of consumer-goods makers change prices and product variety. Based on the working paper dated December 2019.</p><p><a href="https://ericsclee.github.io/podcast/episodes/fracassi-2021-barbarians/script.html">Read the script</a></p>]]></content:encoded>
-      <pubDate>Fri, 27 Nov 2026 23:29:55 +0000</pubDate>
-      <guid isPermaLink="false">fracassi-2021-barbarians</guid>
-      <enclosure url="https://ericsclee.github.io/podcast/episodes/fracassi-2021-barbarians/episode.mp3" length="5216760" type="audio/mpeg"/>
-      <itunes:duration>665</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/fracassi-2021-barbarians/episode.vtt" type="text/vtt" language="en"/>
     </item>
     <item>
       <title>Private Equity in Higher Education (Eaton, Howell &amp; Yannelis, 2020)</title>
