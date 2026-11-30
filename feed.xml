@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>The Economics of Private Equity Funds (Metrick &amp; Yasuda, 2010)</title>
+      <description>Overview of "The Economics of Private Equity Funds," Review of Financial Studies, 2010. How fee contracts in venture capital and buyout funds translate into revenue for fund managers.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/metrick-2010-pe-funds/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "The Economics of Private Equity Funds," Review of Financial Studies, 2010. How fee contracts in venture capital and buyout funds translate into revenue for fund managers.</p><p><a href="https://ericsclee.github.io/podcast/episodes/metrick-2010-pe-funds/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 17:37:07 +0000</pubDate>
+      <guid isPermaLink="false">metrick-2010-pe-funds</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/metrick-2010-pe-funds/episode.mp3" length="5512224" type="audio/mpeg"/>
+      <itunes:duration>697</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/metrick-2010-pe-funds/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Private Equity, Jobs, and Productivity (Davis et al., 2014)</title>
       <description>Overview of "Private Equity, Jobs, and Productivity," American Economic Review, 2014. What private equity buyouts do to employment, job reallocation, productivity, and earnings.
 
