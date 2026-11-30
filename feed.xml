@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Private Equity Buyouts and Workplace Safety (Cohn, Nestoriak &amp; Wardlaw, 2021)</title>
+      <description>Overview of "Private Equity Buyouts and Workplace Safety," Review of Financial Studies, 2021. What happens to injury rates and workplace safety at establishments after a private equity buyout.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/cohn-2021-workplace-safety/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Private Equity Buyouts and Workplace Safety," Review of Financial Studies, 2021. What happens to injury rates and workplace safety at establishments after a private equity buyout.</p><p><a href="https://ericsclee.github.io/podcast/episodes/cohn-2021-workplace-safety/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 17:34:25 +0000</pubDate>
+      <guid isPermaLink="false">cohn-2021-workplace-safety</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/cohn-2021-workplace-safety/episode.mp3" length="5122224" type="audio/mpeg"/>
+      <itunes:duration>648</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/cohn-2021-workplace-safety/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Private Equity, Products, and Consumers (Fracassi, Previtero &amp; Sheen, 2022)</title>
       <description>Overview of "Barbarians at the Store? Private Equity, Products, and Consumers," Journal of Finance, 2022. How private equity buyouts of consumer-goods makers change prices, product variety, and sales.
 
