@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Private Equity, Jobs, and Productivity (Davis et al., 2014)</title>
+      <description>Overview of "Private Equity, Jobs, and Productivity," American Economic Review, 2014. What private equity buyouts do to employment, job reallocation, productivity, and earnings.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/davis-2014-jobs-productivity/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Private Equity, Jobs, and Productivity," American Economic Review, 2014. What private equity buyouts do to employment, job reallocation, productivity, and earnings.</p><p><a href="https://ericsclee.github.io/podcast/episodes/davis-2014-jobs-productivity/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 17:36:13 +0000</pubDate>
+      <guid isPermaLink="false">davis-2014-jobs-productivity</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/davis-2014-jobs-productivity/episode.mp3" length="5831856" type="audio/mpeg"/>
+      <itunes:duration>739</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/davis-2014-jobs-productivity/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Sources of Value Creation in Private Equity Buyouts of Private Firms (Cohn, Hotchkiss &amp; Towery, 2022)</title>
       <description>Overview of "Sources of Value Creation in Private Equity Buyouts of Private Firms," Review of Finance, 2022. Where operating gains come from when private equity buys privately held companies.
 

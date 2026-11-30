@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.253
+Today's paper is "Private Equity, Jobs, and Productivity," by Steven Davis, John Haltiwanger, Kyle Handley, Ron Jarmin, Josh Lerner, and Javier Miranda. It appeared in the American Economic Review in December twenty fourteen.
+
+00:00:15.253 --> 00:00:23.147
+Think of this as the opening of a seminar: the question, the debate behind it, the literature, what the authors do, and what they find.
+
+00:00:23.747 --> 00:00:32.835
+Let's start with the question. When a private equity firm buys a company in a leveraged buyout, what happens to jobs, and what happens to productivity?
+
+00:00:33.435 --> 00:00:48.923
+This is a question people feel strongly about. Critics say buyouts load a firm with debt, and then the owners cut costs by laying people off. Some of them say the gains come only from financial engineering and from taking value away from workers and creditors.
+
+00:00:48.923 --> 00:00:56.304
+The industry says the opposite: buyouts make firms better run, and they create jobs. Both sides have cited numbers.
+
+00:00:56.904 --> 00:01:03.240
+So the question is empirical. And the paper's point is that the existing numbers were not good enough to settle it.
+
+00:01:03.840 --> 00:01:07.957
+Let me explain why, because the data is the real contribution here.
+
+00:01:08.557 --> 00:01:26.413
+First, the industry studies mostly rely on surveys. Firms that respond may not be representative. Second, a firm that cuts five percent of its jobs means something very different if similar firms grew three percent than if they shrank ten percent. So you need a good comparison group.
+
+00:01:26.413 --> 00:01:36.909
+Third, many studies blur buyouts with venture capital, and the controversy is about buyouts. Fourth, and most important, most studies only see a firm's total employment.
+
+00:01:36.909 --> 00:01:50.072
+If a buyout firm sells a division, total employment falls, even though the workers in that division keep their jobs under a new owner. And if the firm buys a division, employment rises with no new jobs created.
+
+00:01:50.072 --> 00:01:58.584
+Without data on individual locations, you cannot separate real job creation and destruction from the buying and selling of business units.
+
+00:01:59.184 --> 00:02:02.725
+Now, the economics. There are a few views of what a buyout does.
+
+00:02:03.325 --> 00:02:17.256
+One view is tax savings and financial engineering. More debt means a lower tax bill, and that can make a buyout profitable without any change in how the firm operates. Under this view, we would not expect productivity gains.
+
+00:02:17.856 --> 00:02:29.803
+A second view is operational improvement. The new owner has strong incentives and fixes the existing business: lower overhead, better management, and managers who are paid for returns.
+
+00:02:30.403 --> 00:02:47.085
+A third view is restructuring. The owner finds that the firm has units that do not fit or do not perform, and sells or shuts them. It puts resources into the units that do well. The firm gets better by moving resources around, not by improving each unit.
+
+00:02:47.685 --> 00:03:02.277
+The authors want to know which of these describes the average buyout. And they care about the difference between net job changes and gross job flows. A firm can be roughly flat in total employment while closing many plants and opening many others.
+
+00:03:02.277 --> 00:03:06.288
+That has very different implications for workers and for productivity.
+
+00:03:06.888 --> 00:03:09.917
+Now, the literature. I'd group it into three strands.
+
+00:03:10.517 --> 00:03:22.571
+The first is the long-standing work on ownership changes and productivity, including takeovers and acquisitions. It asks whether a change in owner leads to changes in how plants are run.
+
+00:03:23.171 --> 00:03:40.216
+The second is work on private equity itself. Much of the early evidence is case studies of famous deals. They show a wide range of outcomes: some buyouts fail to meet their plans, some are about taxes, some improve operations, and some are about selling off weak businesses.
+
+00:03:40.216 --> 00:03:49.944
+The statistical work on employment is thin. It uses small samples, often public companies from the nineteen eighties, and often focuses on manufacturing.
+
+00:03:49.944 --> 00:04:02.595
+It tends to find modest job declines in the United States and United Kingdom, and strong job growth in one study of French buyouts, which the authors of that study attribute to easing financing constraints.
+
+00:04:03.195 --> 00:04:16.293
+The third strand is work on gross job flows and productivity. It finds that, in any year, there is enormous job creation and destruction at individual establishments, much larger than the net change.
+
+00:04:16.293 --> 00:04:24.912
+And it finds that moving jobs and resources from weak units to strong ones accounts for a big share of productivity growth over the medium term.
+
+00:04:25.512 --> 00:04:39.123
+This paper brings the third strand to the second. The gap it fills is to look at private equity using establishment-level data on a very large sample, so it can speak to creation, destruction, and productivity directly.
+
+00:04:39.723 --> 00:04:40.939
+So what do they do?
+
+00:04:41.539 --> 00:04:58.925
+The data come from the Census Bureau. The Longitudinal Business Database covers essentially every employer in the nonfarm private sector in the United States. It reports employment and payroll for every firm and every establishment, meaning every factory, store, or office.
+
+00:04:58.925 --> 00:05:12.131
+The authors link it to commercial databases of private equity deals. For productivity, they use the Census Bureau's surveys of manufacturers, which allow them to measure total factor productivity for each plant.
+
+00:05:12.731 --> 00:05:25.125
+The final sample has about thirty-two hundred target firms, bought between nineteen eighty and two thousand five. Those firms operated about one hundred fifty thousand establishments in the year of the buyout.
+
+00:05:25.125 --> 00:05:41.531
+The authors say the matched deals look like all deals in terms of industry, deal type, and size. About seven percent of private sector employment came under private equity control at some point over a ten-year period from nineteen ninety-eight to two thousand seven.
+
+00:05:42.131 --> 00:05:58.941
+They study two units. One is the establishment: they take every establishment owned by a target at the time of the buyout and follow it, no matter who owns it later. The other is the firm, which also lets them see newly opened sites and the purchase and sale of establishments.
+
+00:05:58.941 --> 00:06:02.269
+For the firm analysis they follow outcomes for two years.
+
+00:06:02.869 --> 00:06:18.763
+The empirical approach is a comparison of targets to similar firms and establishments that were not bought. The comparison group is defined by cells: industry, firm size, firm age, whether the firm has multiple establishments, and the year of the buyout.
+
+00:06:18.763 --> 00:06:34.464
+They also control for the firm's growth in the years before the deal. The authors argue that with so many cells and such rich controls, the assumption that targets and controls would have behaved the same in the absence of the buyout is more plausible than in earlier work.
+
+00:06:34.464 --> 00:06:40.373
+They also note that targets did not show unusually weak employment growth in the years before the deal.
+
+00:06:40.973 --> 00:06:46.456
+Now the results, starting with jobs at the establishments that existed at the time of the buyout.
+
+00:06:47.056 --> 00:07:06.085
+Employment at these establishments falls relative to controls. The cumulative gap is about three percent of initial employment after two years, and about six percent after five years. Job destruction is higher at targets. But job creation at these establishments is, if anything, higher at targets.
+
+00:07:06.085 --> 00:07:15.109
+About half of the extra destruction comes from establishments that shut down. So, jobs that existed at the time of a buyout are at greater risk.
+
+00:07:15.709 --> 00:07:32.285
+That is the establishment-level result. But it misses jobs created at new sites. When the authors move to the firm level, they find target firms open more new establishments than controls, adding new jobs of nearly two percent of initial employment over two years.
+
+00:07:32.285 --> 00:07:47.880
+Target firms also do more acquisitions and more divestitures. Adding up all of these margins, employment at target firms is lower than at controls by less than one percent of initial employment over two years. So the net employment effect is small.
+
+00:07:48.480 --> 00:08:03.520
+The bigger effect is on gross flows. Over two years, job creation and destruction at target firms exceeds that at controls by fourteen percent of initial employment. That is about twenty-five percent of the baseline pace at control firms.
+
+00:08:03.520 --> 00:08:13.419
+A bit under half of this, forty-five percent, comes from organic creation and destruction at establishments. The rest comes from acquisitions and divestitures.
+
+00:08:14.019 --> 00:08:30.040
+The authors then ask what kind of reallocation this is. One possibility is that private equity makes some firms grow fast and others shrink fast. The other is that within each firm, the owner shifts jobs from some units to others. They find the second dominates.
+
+00:08:30.040 --> 00:08:42.840
+Most of the extra reallocation takes place within firms. For organic changes, it is the entire story. In their words, private equity acts as an agent of restructuring inside target firms.
+
+00:08:43.440 --> 00:08:57.605
+There is also a lot of variation across deal types and industries. In public-to-private deals, the deals that get the most attention, employment at target firms falls by more than ten percent relative to controls over two years.
+
+00:08:57.605 --> 00:09:12.731
+In private-to-private deals, which are most of the deals, employment grows about ten percent relative to controls, mostly through acquisitions. That fits the idea that for privately held firms, a buyout can relax constraints and fund expansion.
+
+00:09:12.731 --> 00:09:25.275
+In retail, employment falls by nearly twelve percent over five years, while in manufacturing the drop is modest. In every deal type, reallocation within the firm is higher at targets than at controls.
+
+00:09:25.875 --> 00:09:28.179
+Now productivity, in manufacturing.
+
+00:09:28.779 --> 00:09:41.259
+Over two years, total factor productivity grows about two percent more at target firms than at controls. Productivity for control firms is slightly negative over the same period. That is a large gain.
+
+00:09:41.859 --> 00:09:58.819
+Where does it come from? Not from improving existing plants. For plants that continue, the authors find no clear difference in productivity growth. The gains come from reallocation. Target firms close more plants at the bottom of the productivity distribution within their industry.
+
+00:09:58.819 --> 00:10:13.965
+And target firms open new plants that are much more productive than the plants controls open. The share of new plants in the top third of the productivity distribution is nearly twice as large at targets, and the share in the bottom third is half as large.
+
+00:10:13.965 --> 00:10:29.837
+Using an accounting decomposition, they find that about three quarters of the productivity gain comes from entry and exit of plants, and almost all of that comes from the direction of the reallocation, meaning which plants are closed and opened, rather than just the pace.
+
+00:10:29.837 --> 00:10:39.181
+When they apply the same calculation using the reallocation rates for the whole private sector, the implied productivity gain is larger, about three percent.
+
+00:10:39.781 --> 00:10:52.496
+The last outcome is pay. Earnings per worker at continuing establishments fall about two percent relative to controls over two years. Across all adjustment margins, the decline is about four percent.
+
+00:10:52.496 --> 00:11:06.555
+The cuts are largest in industries that rely on less skilled labor, such as retail, wholesale, and services. Plants that are shut down are not high-pay plants. But target firms do tend to sell off high-pay establishments.
+
+00:11:06.555 --> 00:11:14.597
+The authors note that their data do not let them separate wages from hours, or pay for a given worker from a change in who is employed.
+
+00:11:15.197 --> 00:11:28.872
+Let me pull this together in the authors' terms. Buyouts raise the risk that a job at an existing establishment disappears. But they also raise job creation at new sites, and the net employment effect over two years is small.
+
+00:11:28.872 --> 00:11:43.315
+Buyouts speed up the reallocation of jobs and plants, especially within firms. That reallocation is directed toward more productive units, and it raises productivity in manufacturing. And buyouts lower earnings per worker.
+
+00:11:43.915 --> 00:11:57.760
+The authors conclude that buyouts improve operating margins in two ways: by raising productivity and by lowering unit labor costs. The leverage in the capital structure then magnifies the gain in profits per share.
+
+00:11:57.760 --> 00:12:06.464
+They say the results reject the view that private equity returns rest entirely on financial engineering and on transfers from other stakeholders.
+
+00:12:06.464 --> 00:12:17.045
+But they also say the picture is more nuanced than either side of the public debate has claimed, and that one should be careful about painting with a broad brush across industries and deal types.
+
+00:12:17.645 --> 00:12:18.819
+Thanks for listening.
