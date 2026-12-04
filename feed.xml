@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Home Bias and Local Contagion: Funds of Hedge Funds (Sialm, Sun &amp; Zheng, 2020)</title>
+      <description>Overview of "Home Bias and Local Contagion: Evidence from Funds of Hedge Funds," Review of Financial Studies, 2020. Why funds of hedge funds overweight nearby managers, and what it does to performance and flows.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/sialm-2020-home-bias/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Home Bias and Local Contagion: Evidence from Funds of Hedge Funds," Review of Financial Studies, 2020. Why funds of hedge funds overweight nearby managers, and what it does to performance and flows.</p><p><a href="https://ericsclee.github.io/podcast/episodes/sialm-2020-home-bias/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 00:10:02 +0000</pubDate>
+      <guid isPermaLink="false">sialm-2020-home-bias</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/sialm-2020-home-bias/episode.mp3" length="5208792" type="audio/mpeg"/>
+      <itunes:duration>656</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/sialm-2020-home-bias/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Tax-Efficient Asset Management: Equity Mutual Funds (Sialm &amp; Zhang, 2020)</title>
       <description>Overview of "Tax-Efficient Asset Management: Evidence from Equity Mutual Funds," Journal of Finance, 2020. How mutual funds' tax burdens relate to investor clienteles, performance, and trading.
 
