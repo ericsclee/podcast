@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.912
+Today's paper is "Efficiently Inefficient Markets for Assets and Asset Management," by Nicolae Garleanu and Lasse Heje Pedersen. It appeared in the Journal of Finance in August twenty eighteen. Think of this as the opening of a seminar.
+
+00:00:14.912 --> 00:00:25.536
+It is a theory paper, so I'll cover the motivation, the key assumptions, the set-up told as a story, the main results with their intuition, and then the authors' takeaways.
+
+00:00:26.136 --> 00:00:27.843
+Let's start with the motivation.
+
+00:00:28.443 --> 00:00:43.333
+Asset managers play a central role in making markets efficient. They are big enough to pay for information about assets. But finding a good manager is itself costly. Institutional investors literally fly around the world to meet managers.
+
+00:00:43.333 --> 00:00:55.131
+They look at the investment process, the trading systems, the risk management, and so on. Individuals search too, through bank branches, the internet, and advisors. So there are two layers of frictions.
+
+00:00:55.131 --> 00:01:01.509
+Managers pay to learn about assets, and investors pay to find managers who actually have that information.
+
+00:01:02.109 --> 00:01:15.592
+The paper asks three questions. How does the search for managers affect how efficient security prices are? Which kind of manager should we expect to outperform? And which kind of investor should use active management at all?
+
+00:01:16.192 --> 00:01:34.645
+Now the background. The starting point is a classic puzzle from the idea that markets are fully efficient. If prices already reflect all information, nobody has a reason to pay for information, so how did the prices become efficient? The standard answer is that markets are only partly efficient.
+
+00:01:34.645 --> 00:01:46.080
+Prices are noisy, so some people earn a return on information that just pays for its cost. The authors call this an equilibrium degree of disequilibrium, and they borrow the idea.
+
+00:01:46.680 --> 00:02:01.656
+There is a second puzzle that is specific to asset management. If asset markets are efficient, then managers cannot beat the market, so the fees they charge must be paid for nothing. That would mean the market for asset management is itself inefficient.
+
+00:02:01.656 --> 00:02:06.712
+So you cannot have efficient markets for assets and also efficient markets for managers.
+
+00:02:07.312 --> 00:02:10.363
+Now the literature. I would group it into four strands.
+
+00:02:10.963 --> 00:02:22.077
+The first is the classic work on noisy markets with costly information. It explains why prices are partly informative, but it has investors collecting information themselves.
+
+00:02:22.677 --> 00:02:33.344
+The second is theory on delegated investing. It points out that someone who has information can invest on behalf of many others, so professional managers arise naturally.
+
+00:02:33.944 --> 00:02:50.157
+The third is a benchmark in which the market for asset management is perfectly competitive. In that benchmark, managers earn exactly zero after fees, and investors move money until that is true. But it takes asset prices as given and inefficient.
+
+00:02:50.757 --> 00:03:04.560
+The fourth is the evidence. The old view was that the average fund has no skill. The newer view is that the average hides large differences across managers, in mutual funds, hedge funds, private equity, and venture capital.
+
+00:03:04.560 --> 00:03:10.725
+Other work shows that investors do not move money easily, which is the kind of friction this paper builds on.
+
+00:03:11.325 --> 00:03:19.837
+The gap is a model where both layers are present at once, and where price efficiency and the efficiency of asset management are determined together.
+
+00:03:20.437 --> 00:03:22.912
+Now the key assumptions. There are only a few.
+
+00:03:23.512 --> 00:03:40.067
+First, investors cannot costlessly identify an informed manager. To find one and check that she really has the information, they pay a search cost. The cost is lower when more managers are informed, and higher when more investors are competing for managers' time.
+
+00:03:40.667 --> 00:03:51.056
+Second, collecting information about the asset costs a manager a fixed amount. Because it is fixed, it makes sense for one manager to collect it and serve many investors.
+
+00:03:51.656 --> 00:03:59.891
+Third, an investor and a manager who meet bargain over the fee, after the costs are already spent. So the fee is determined within the model.
+
+00:04:00.491 --> 00:04:13.824
+Fourth, there are noise traders and noise allocators. Noise traders trade randomly in the asset, as in the classic work, so prices never fully reveal what informed people know. Noise allocators are the new idea.
+
+00:04:13.824 --> 00:04:28.032
+They hand their money to randomly chosen managers, perhaps out of trust, and they cannot tell informed managers from uninformed ones. They play the same role in the market for managers that noise traders play in the market for assets.
+
+00:04:28.032 --> 00:04:33.195
+Without them, a manager's size would give her away as informed, and nobody would search.
+
+00:04:33.795 --> 00:04:35.501
+Now the set-up, as a story.
+
+00:04:36.101 --> 00:04:53.659
+There is one risky asset and a risk-free asset. The value of the risky asset is uncertain. A manager who pays the cost gets a noisy signal about it. Prices are set in a competitive market where the supply is also noisy, so prices reflect the signal only in part.
+
+00:04:54.259 --> 00:05:09.597
+There are investors, who all dislike risk. Each has three options. They can invest on their own without information. They can pay to get the signal themselves. Or they can pay a search cost to find an informed manager, and then pay the manager a fee.
+
+00:05:09.597 --> 00:05:22.867
+The authors show that collecting the signal yourself is dominated, as long as finding a manager costs less than half what it costs to be one. That is because searching lets many investors share one information cost.
+
+00:05:23.467 --> 00:05:40.213
+There are also managers. Each can pay to become informed, or stay uninformed and just collect fees from whoever lands on them. An uninformed manager gets only noise allocators. An informed manager gets those too, plus a share of the investors who searched.
+
+00:05:40.813 --> 00:05:55.405
+What hurts? Searching investors pay the search cost and the fee. Managers pay for information. Everyone suffers from a market in which prices are not fully informative, but that inefficiency is exactly what gives information its value.
+
+00:05:56.005 --> 00:06:15.056
+The equilibrium is easy to describe. The gain from being informed is the amount by which the price is inefficient, scaled by risk aversion. The fee splits that gain, so the fee is about half of it. Investors are indifferent between searching and staying uninformed, so the search cost equals the fee.
+
+00:06:15.056 --> 00:06:31.632
+Managers are indifferent between becoming informed and not, so expected fee revenue just covers the information cost. Two conditions pin down how many investors search and how many managers are informed. The authors note the solution is surprisingly simple.
+
+00:06:32.232 --> 00:06:33.427
+Now the key results.
+
+00:06:34.027 --> 00:06:47.552
+The first result is about performance. Informed managers beat uninformed investing, both before and after fees. Uninformed managers fall short after fees, because they charge a fee without adding anything.
+
+00:06:47.552 --> 00:07:05.813
+The outperformance of informed managers after fees exactly pays investors back for their search cost. So where search is more costly, the best managers must outperform by more. That fits the fact that the top managers in hedge funds and private equity do better than the top mutual funds.
+
+00:07:06.413 --> 00:07:23.587
+What about the average manager? That depends on the number of noise allocators. If there are few, the average manager beats the market after fees. If there are many, the average manager lags. The authors then allow searching for a random manager for free, perhaps by looking at size.
+
+00:07:23.587 --> 00:07:38.179
+In that case, investors would pile in until the average manager breaks even. So the average can be zero, while individual managers still differ a lot. The zero-skill benchmark holds for the industry, but not manager by manager.
+
+00:07:38.779 --> 00:07:56.741
+The second result is the one in the title. When search gets cheaper, more money goes to active management, fees fall, and prices get more efficient. In the limit, as search costs go to zero, prices become fully efficient, even though the cost of collecting information has not changed at all.
+
+00:07:56.741 --> 00:08:14.555
+The reason is consolidation. Investors share the information cost through a shrinking number of larger managers, so the total spent on information falls toward zero. That gets around the classic puzzle. The number of managers can rise at first, but falls as search costs keep dropping.
+
+00:08:15.155 --> 00:08:30.493
+The third result is about information costs. When information about an asset is more costly, fewer managers collect it, fees are higher, and the asset is less efficiently priced. Higher risk draws more investors and more managers into the market.
+
+00:08:31.093 --> 00:08:43.595
+The fourth result is about how big the inefficiency is. The authors say the answer to whether markets are inefficient is neither yes nor no, but about six percent. This comes from a simple calculation.
+
+00:08:43.595 --> 00:09:01.131
+If investors have a relative risk aversion of three and the fee is one percent, then price inefficiency is about six percent. In Sharpe ratio terms, if uninformed investing has a squared Sharpe ratio of point four two, informed investing has about point five three two.
+
+00:09:01.131 --> 00:09:08.811
+That is a small gap, and hard to detect in data. The authors warn that the model is stylized and needs empirical work.
+
+00:09:09.411 --> 00:09:24.472
+The fifth set of results is about who should be active. The authors let investors differ in wealth, risk aversion, and sophistication, meaning how cheaply they can search. And they let managers differ in how cheaply they can collect information.
+
+00:09:24.472 --> 00:09:39.811
+An investor should search for a manager if their search cost is small relative to their wealth, adjusted for risk aversion. So large and sophisticated investors should search. Small unsophisticated investors should simply stay uninformed.
+
+00:09:39.811 --> 00:09:44.376
+Likewise, only managers with low information costs should become informed.
+
+00:09:44.976 --> 00:10:01.232
+The consequences are testable. Large and sophisticated investors earn more, before and after fees, and pay lower percentage fees. If a small investor ends up with an active manager, he is probably a noise allocator, and he can expect to underperform.
+
+00:10:01.232 --> 00:10:09.701
+On the manager side, managers with larger and more sophisticated clients should outperform, because their clients have already done the due diligence.
+
+00:10:09.701 --> 00:10:20.560
+Larger managers should also do better on average, as should managers with lower information costs, such as better trained managers or those in bigger firms with shared research.
+
+00:10:21.160 --> 00:10:39.933
+The authors point to existing evidence for these predictions. Funds sold to institutions beat comparable retail funds. Institutions earn positive returns after fees. Funds sold directly to investors beat funds sold through brokers. Larger institutions do better in private equity.
+
+00:10:39.933 --> 00:10:46.781
+And larger investors pay lower fees to the same manager, which is hard to square with the zero-skill benchmark.
+
+00:10:47.381 --> 00:11:02.165
+The model also says something about the industry. The industry as a whole has decreasing returns, because more informed money makes prices more efficient. But a single manager does not face decreasing returns, holding the industry fixed.
+
+00:11:02.165 --> 00:11:14.240
+Fees are higher where assets are harder to study or where search is more costly, which helps explain why hedge funds charge more than mutual funds, and global equity funds more than domestic ones.
+
+00:11:14.840 --> 00:11:32.675
+The extensions are light. One allows investors to pick managers using size alone. One lets investors and managers differ in size and skill, which gave us the last results. One shows how to derive the behavior of noise allocators from a high cost of investing on their own.
+
+00:11:32.675 --> 00:11:37.304
+And a short appendix describes how real investors search and do due diligence.
+
+00:11:37.904 --> 00:11:40.016
+Let me wrap up with the authors' takeaways.
+
+00:11:40.616 --> 00:11:56.083
+The authors say this is the classic theory of costly information, but with asset management added. Markets for assets and markets for managers are linked, and both are efficiently inefficient. Prices are as informative as the frictions allow.
+
+00:11:56.083 --> 00:12:10.013
+The central message is that efficiency of security prices depends on how easily investors can find informed managers. As search gets easier, markets get more efficient, fees fall, and the industry consolidates.
+
+00:12:10.613 --> 00:12:27.211
+The model also says that some managers should outperform after fees, and that the extra return pays for the cost of finding them. It says that outperformance should go to the managers who have large and sophisticated investors, and that small investors are better off passive.
+
+00:12:27.211 --> 00:12:31.712
+In their view, this helps explain several facts that other theories find puzzling.
+
+00:12:32.312 --> 00:12:33.485
+Thanks for listening.
