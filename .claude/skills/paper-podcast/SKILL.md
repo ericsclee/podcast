@@ -45,6 +45,19 @@ Think of it as the **first 10-15 minutes of a seminar**, before going into the w
 - **No critique** of the paper by the narrator. Report the authors' own caveats only when they bear on interpretation.
 - Single narrator, no "host" banter. Open by naming the paper, authors, and venue and year, with a one-line roadmap. Close with the authors' takeaway and "Thanks for listening."
 
+## Pure theory / model papers (user's format)
+
+For papers whose main contribution is a model (no empirical design), replace the empirical-design and results parts with this structure. Same audience, same simple language, still about 11-15 minutes:
+
+1. **Motivation.** Why the authors write this model and why it matters: the puzzle, fact, or gap in the literature it addresses.
+2. **Key assumptions.** The few assumptions that drive the results, in words, and why they are reasonable or what they stand in for.
+3. **Rough sketch of the set-up.** Who the economic agents are, what each wants, what problem each solves, what constraints they face, what hurts them in this economy, and what frictions exist. Do NOT recite equations or notation. Describe the economy as a story.
+4. **Key results.** The main propositions or findings, stated in words with the economic intuition for why they hold.
+5. **Extensions: light touch.** Mention extensions only briefly, one line each at most, and only if they matter for the takeaways. No detailed treatment.
+6. **Wrap up with the authors' key takeaways**, as for empirical papers, then "Thanks for listening."
+
+Literature is still covered holistically by theme, not by author name. Still no narrator critique.
+
 ## Writing for text-to-speech
 
 - Spell out numbers and units in words ("seventy-five percent", "two thousand four", "five hundred fifteen dollars").
