@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.592
+Today's paper is "Pension Fund Flows, Exchange Rates, and Covered Interest Rate Parity," by Felipe Aldunate, Zhi Da, Borja Larrain, and Clemens Sialm. It appeared in the Journal of Financial Economics in twenty twenty-five.
+
+00:00:14.592 --> 00:00:21.227
+Think of this as the opening of a seminar: the question, the setting, the literature, what they do, and what they find.
+
+00:00:21.827 --> 00:00:34.115
+Let's start with the question. Suppose a large group of investors suddenly wants to buy or sell foreign currency, for reasons that have nothing to do with the economy. What happens to the exchange rate?
+
+00:00:34.115 --> 00:00:40.344
+And what happens to the link between spot and forward prices, the link that is supposed to hold by arbitrage?
+
+00:00:40.944 --> 00:00:58.672
+That link is called covered interest parity. The idea is simple. You can hold dollars and earn the dollar interest rate. Or you can swap into another currency, earn that currency's interest rate, and lock in the exchange rate back to dollars with a forward contract. Those two should pay the same.
+
+00:00:58.672 --> 00:01:10.768
+If they don't, someone can borrow in one place, lend in the other, and make a riskless profit. The gap between the two returns is called the cross-currency basis. In a frictionless market it is zero.
+
+00:01:11.368 --> 00:01:24.509
+Since the financial crisis, it has not been zero. Many currencies show persistent gaps. That is a puzzle, because the trade looks like free money. The usual answer is that the banks who would do the trade face limits.
+
+00:01:24.509 --> 00:01:35.517
+Regulation and risk constraints make it costly for them to use their balance sheets. The paper wants direct evidence on this, and it wants a clean way to see demand pushing on the market.
+
+00:01:36.117 --> 00:01:50.816
+That is hard, for a familiar reason. Currency flows usually come from people who know something, or who respond to news. So it is difficult to tell whether a flow moves prices, or whether both just respond to the same information.
+
+00:01:50.816 --> 00:01:55.467
+What you want is a large, well-identified flow that carries no information.
+
+00:01:56.067 --> 00:01:57.816
+The authors find one in Chile.
+
+00:01:58.416 --> 00:02:16.955
+Here is the setting. Chile has a private pension system. Workers choose among five funds, labeled A through E. Fund A is mostly stocks. Fund E is mostly bonds. Savers can switch between funds, usually online, and it is free. The funds differ a lot in how much they hold abroad.
+
+00:02:16.955 --> 00:02:33.765
+The riskiest fund keeps about seventy-five percent of its portfolio in foreign assets. The safest keeps about six percent. So when savers move from the safe fund to the risky one, the system ends up buying a lot of foreign currency, even though no one planned a currency trade.
+
+00:02:34.365 --> 00:02:47.699
+The trigger is an advisory firm called Felices y Forrados, which translates to "Happy and Loaded." It started in twenty eleven and told subscribers when to move between funds. It was a market-timing service.
+
+00:02:47.699 --> 00:03:03.699
+By twenty twenty it had about one hundred thirty thousand paying subscribers and many more followers on social media. Between twenty eleven and early twenty twenty it made eighty-two recommendations. Many were big switches between the stock fund and the bond fund.
+
+00:03:03.699 --> 00:03:09.181
+When one arrived, savers filed switch requests, and large flows followed a few days later.
+
+00:03:09.781 --> 00:03:24.139
+The key point is that these recommendations are not informed about currencies. The firm's goal was to time stocks versus bonds. The currency effect was a side effect. The authors argue the advice has no real timing skill.
+
+00:03:24.139 --> 00:03:42.379
+Following it did not beat buy-and-hold in a consistent way, and the risk-adjusted returns were no better than simple portfolios. The timing of the emails is also close to unpredictable. Standard predictors of exchange rates explain at most two percent of the variation in the recommendations.
+
+00:03:42.379 --> 00:03:47.797
+And the transfers come from many small retail savers, not a few sophisticated investors.
+
+00:03:48.397 --> 00:04:00.216
+Two institutional details matter for the timing. First, a switch request is carried out four days later. Second, there is a daily cap, so very large flows are spread over several days.
+
+00:04:00.816 --> 00:04:20.144
+One more feature of the Chilean market matters a lot. The peso is a non-deliverable currency. Forward contracts are settled in dollars, not pesos. As a result, the spot and forward markets are partly separate. Spot trading needs a local bank account, so foreigners mostly trade in the forward market.
+
+00:04:20.144 --> 00:04:22.619
+That makes local banks the bridge between the two.
+
+00:04:23.219 --> 00:04:29.704
+Now the economics, which is the heart of the paper. Walk through a recommendation to move into the stock fund.
+
+00:04:30.304 --> 00:04:42.528
+Pension funds need foreign currency, so they buy dollars spot from local banks. The banks do not hold a pile of dollars. They borrow dollars abroad and sell them on. Now the banks are short dollars.
+
+00:04:42.528 --> 00:04:55.371
+They do not want that exposure, and regulation penalizes it, so they hedge by buying dollars forward, mostly from foreigners. The demand shock has moved from the spot market to the forward market, through the banks.
+
+00:04:55.971 --> 00:05:09.261
+If arbitrage were free, that would be the end of it. The spot and forward prices would move together, and covered interest parity would hold. But banks that hold these positions use up capital. So they ask for compensation.
+
+00:05:09.261 --> 00:05:26.669
+They charge the pension funds a high price in spot, and they pay foreigners less than that in forward. The gap between the two is the cross-currency basis moving. The authors read this as the banks' payment for taking on the intermediary role. And it should be larger when bank capital is tight.
+
+00:05:27.269 --> 00:05:29.445
+Now the literature, in four strands.
+
+00:05:30.045 --> 00:05:46.259
+The first is the origins of covered interest parity violations. The leading explanations are tighter bank regulation after the crisis and strong demand for hedging. This paper gives direct, daily evidence on the hedging channel, using actual bank positions.
+
+00:05:46.859 --> 00:06:04.309
+The second is limits to arbitrage and intermediary asset pricing. Here, the theory says prices depend on how much capital the intermediaries have. Most evidence uses aggregate measures. This paper adds a case where noise traders and intermediaries can both be observed.
+
+00:06:04.909 --> 00:06:21.997
+The third is the effect of flows on exchange rates. The classic finding is that order flow moves currencies, but flows are usually informed, or hard to separate from news. Some studies use index rebalancings or structural demand systems to get cleaner variation.
+
+00:06:21.997 --> 00:06:27.800
+This is an alternative source, and it speaks to the idea that demand curves for assets are steep.
+
+00:06:28.400 --> 00:06:46.085
+The fourth is financial advice and retail behavior, which asks whether advisers move markets. The authors' own earlier work showed these same recommendations move Chilean stock and bond prices. This paper asks about the currency market, and about the forward market in particular.
+
+00:06:46.685 --> 00:06:47.901
+So what do they do?
+
+00:06:48.501 --> 00:07:03.392
+The data are daily. They combine fund flows for the pension system, spot and one-month forward exchange rates, interest rates, and central bank data on the buying and selling positions of Chilean banks, from twenty eleven to early twenty twenty.
+
+00:07:03.392 --> 00:07:12.672
+They stop there on purpose, because after that the pension system saw huge early withdrawals during the pandemic, which changes the nature of the experiment.
+
+00:07:13.272 --> 00:07:32.131
+The empirical design is an event study plus time-series regressions. The explanatory variable is the recommendation, scaled by how much foreign exposure the move creates. They look at the ten days after each email. The authors claim this works as a source of uninformed demand for three reasons.
+
+00:07:32.131 --> 00:07:50.200
+The recommendations show no link to standard exchange rate predictors. They arrive at irregular times and in both directions. And the source of the flows is clearly identified. They also add controls for interest rates, inflation, copper prices, and other emerging market currencies.
+
+00:07:50.800 --> 00:07:51.909
+Now the results.
+
+00:07:52.509 --> 00:08:07.357
+First, the flows. About four days after a recommendation, flows hit. A full switch from the bond fund to the stock fund moves about two and a half percent of the stock fund's assets in on the fourth day, and about four percent out of the bond fund.
+
+00:08:07.357 --> 00:08:16.701
+A typical switch of this kind implies a foreign currency trade of about eight hundred fifty million dollars. These flows are concentrated in the first week.
+
+00:08:17.301 --> 00:08:33.024
+Second, the exchange rate. The peso weakens, meaning the dollar gets more expensive, by about point five nine percent over five trading days after a recommendation to move into foreign assets. Prices react right away, before the flows arrive.
+
+00:08:33.024 --> 00:08:42.240
+The authors say this fits other traders, who can see the emails, trading ahead of the pension funds. There is no clear reversal over the following five days.
+
+00:08:42.240 --> 00:08:51.307
+The effect is about the same after buy and sell recommendations, and it is stronger in the second half of the sample, when the advisory firm was more popular.
+
+00:08:51.907 --> 00:09:10.061
+From this the authors back out a price elasticity of demand for the peso. They compare the flow to different measures of the money supply, and the estimates range from about minus point five to about minus three point three. They say this is far from the infinite elasticity of a frictionless market.
+
+00:09:10.061 --> 00:09:19.853
+The demand curve slopes down steeply. For comparison, the same authors found an elasticity of about minus point four five in the Chilean stock market.
+
+00:09:20.453 --> 00:09:37.819
+Third, the banks. In the ten days after a recommendation to buy foreign assets, banks sell about six hundred million dollars in the spot market, about one point eight percent of their equity. At the same time they buy about seven hundred million dollars forward, about two percent of equity.
+
+00:09:37.819 --> 00:09:53.968
+The net position is close to zero. So the banks are almost perfectly hedged. Monthly data by counterparty show the other side clearly: pension funds trade with banks in spot, and foreigners trade with banks in forward. The abnormal volume is large too.
+
+00:09:53.968 --> 00:10:04.464
+Spot volume is about fifty-four percent above normal in the five days afterward. The authors conclude that the shock is too big for ordinary market participants to absorb.
+
+00:10:05.064 --> 00:10:22.963
+Fourth, covered interest parity. The one-month cross-currency basis falls by about thirty-four basis points, annualized, over five days after a recommendation to buy foreign assets. For the typical switch from the bond fund to the stock fund, that is about twenty-three basis points.
+
+00:10:22.963 --> 00:10:36.936
+Almost all of it comes from the forward premium. Interest rates barely move. So this is not a story of changing default risk, and they also show that the recommendations are unrelated to Chilean credit default swap spreads.
+
+00:10:36.936 --> 00:10:45.384
+The basis effect shows up with a lag of at least three days, matching the delayed trading by banks, in contrast to the immediate move in the spot rate.
+
+00:10:45.984 --> 00:10:58.336
+Fifth, the evidence on limits to arbitrage. The effect on the basis is stronger around quarter ends, with a five-day change of about minus point nine two versus minus point three six on other days.
+
+00:10:58.336 --> 00:11:13.440
+And it is stronger when bank capital slack has recently fallen, meaning banks are closer to their regulatory minimum. The authors say both patterns fit the idea that banks need compensation for using scarce balance sheet. One note on the pattern.
+
+00:11:13.440 --> 00:11:21.589
+The effect is clearest after recommendations to buy foreign assets, which fits the fact that the banking system is on net short dollars.
+
+00:11:22.189 --> 00:11:38.957
+So the takeaway, in the authors' words. Large flows that carry no information can still move exchange rates by a lot. Local banks provide liquidity to pension funds in the spot market, then hedge in the forward market, which passes the demand shock across markets.
+
+00:11:38.957 --> 00:11:56.643
+That hedging demand, together with limits to arbitrage that come from bank risk-bearing constraints, produces deviations from covered interest parity. The Chilean pension system gives a rare chance to watch noise traders and financial intermediaries interact in the foreign exchange market.
+
+00:11:57.243 --> 00:11:58.416
+Thanks for listening.
