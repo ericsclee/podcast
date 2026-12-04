@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Tax-Efficient Asset Management: Equity Mutual Funds (Sialm &amp; Zhang, 2020)</title>
+      <description>Overview of "Tax-Efficient Asset Management: Evidence from Equity Mutual Funds," Journal of Finance, 2020. How mutual funds' tax burdens relate to investor clienteles, performance, and trading.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/sialm-2020-tax-efficient/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Tax-Efficient Asset Management: Evidence from Equity Mutual Funds," Journal of Finance, 2020. How mutual funds' tax burdens relate to investor clienteles, performance, and trading.</p><p><a href="https://ericsclee.github.io/podcast/episodes/sialm-2020-tax-efficient/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 00:09:09 +0000</pubDate>
+      <guid isPermaLink="false">sialm-2020-tax-efficient</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/sialm-2020-tax-efficient/episode.mp3" length="5039064" type="audio/mpeg"/>
+      <itunes:duration>640</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/sialm-2020-tax-efficient/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Unobserved Actions of Mutual Funds (Kacperczyk, Sialm &amp; Zheng, 2008)</title>
       <description>Overview of "Unobserved Actions of Mutual Funds," Review of Financial Studies, 2008. How the gap between a fund's reported returns and its holdings-implied returns reveals skill and hidden actions.
 

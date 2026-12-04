@@ -1,0 +1,154 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.968
+Today's paper is "Tax-Efficient Asset Management: Evidence from Equity Mutual Funds," by Clemens Sialm and Hanjiang Zhang. It appeared in the Journal of Finance in April twenty twenty.
+
+00:00:11.968 --> 00:00:19.755
+Think of this as the opening of a seminar: the question, the economics behind it, the literature, what they do, and what they find.
+
+00:00:20.355 --> 00:00:34.200
+Let's start with the question. Some mutual funds hand their investors big tax bills, and others do not. Do funds that are good at avoiding taxes pay for it with worse returns before taxes? Or are they simply better funds?
+
+00:00:34.800 --> 00:00:52.677
+This matters because of how mutual funds are taxed in the United States. A fund does not pay tax itself. It must pass its dividends and its realized capital gains through to its shareholders, and the shareholders pay the tax. That is true even if they never sold a single share of the fund.
+
+00:00:53.277 --> 00:01:10.429
+So when a fund manager sells a stock at a gain, the fund's shareholders owe tax that year. Gains on positions held for less than a year are taxed at higher rates than gains on positions held longer. Gains the fund has not realized stay untaxed until the stock is sold.
+
+00:01:10.429 --> 00:01:21.864
+A fund can therefore lower its investors' tax bill in three ways. It can put off realizing gains. It can realize losses early. And it can avoid stocks with high dividend yields.
+
+00:01:22.464 --> 00:01:35.477
+The authors measure the cost with what they call the tax burden. It is the difference between a fund's return before tax and after tax, for an investor in the top federal tax bracket who holds the fund and never sells.
+
+00:01:35.477 --> 00:01:52.309
+The average tax burden in their sample is one point zero eight percent of fund value per year. That is about the same size as the average expense ratio, which is one point one four percent. So taxes are as large a cost as fees, yet fees get far more attention.
+
+00:01:52.909 --> 00:01:57.219
+Now, the economics. There are two opposing views about tax-efficient funds.
+
+00:01:57.819 --> 00:02:11.088
+The first view says tax management is a constraint. If a manager refuses to sell winners, or avoids dividend payers, the manager has fewer options. Fewer options should mean lower returns before tax.
+
+00:02:11.088 --> 00:02:19.707
+In equilibrium you would expect the lower tax bill to be paid for with lower pre-tax returns, so that taxable investors end up indifferent.
+
+00:02:20.307 --> 00:02:38.291
+The second view says tax efficiency is a signal. A manager who is careful about taxes may also be careful about trading costs, may pick stocks better, and may hold stocks that happen to do well. If so, tax-efficient funds could beat tax-inefficient funds both before and after tax.
+
+00:02:38.891 --> 00:02:52.267
+The paper also has a simple theory model to discipline the first view. There are two strategies. One is taxed more heavily than the other. Both have decreasing returns to scale, so returns fall as more money flows in.
+
+00:02:52.267 --> 00:03:04.619
+There are two kinds of investors: taxable ones and tax-exempt ones, such as people investing through retirement accounts. The model gives sharp predictions, depending on how much of the wealth is taxable.
+
+00:03:05.219 --> 00:03:24.845
+If most investors are tax-exempt, they are the ones who set prices, and returns before tax are equal across the two strategies. Taxable investors then simply pick the lower-tax strategy and do better after tax. If most investors are taxable, they set prices, and returns after tax are equal.
+
+00:03:24.845 --> 00:03:41.507
+The tax-exempt investors tilt toward the heavily taxed strategy and earn more before tax. In between, the two groups fully separate, and neither before-tax nor after-tax returns are equalized. The standard benchmark says that fund flows should equalize returns.
+
+00:03:41.507 --> 00:03:45.155
+This model says that, with different tax clienteles, they need not.
+
+00:03:45.755 --> 00:03:52.816
+So the empirical question is also a test of how well money flows across funds respond to tax efficiency.
+
+00:03:53.416 --> 00:03:56.424
+Now the literature, which I'd group into three strands.
+
+00:03:57.024 --> 00:04:14.453
+The first is about taxes and mutual funds. It shows that taxes are a large drag on after-tax returns for taxable investors. It studies how tax burdens relate to the way funds are run, to the timing of capital gains distributions, and to year-end tax-loss selling.
+
+00:04:14.453 --> 00:04:26.165
+It also looks at whether investors respond to after-tax returns when they move money. And it asks whether funds held mostly in retirement plans manage taxes differently from other funds.
+
+00:04:26.765 --> 00:04:45.560
+The second is about mutual fund performance. This work shows that fees and trading costs eat up much of what active managers earn. It documents that fund returns are only weakly predictable, and it studies how fund size and flows erode performance. This paper adds taxes to that list of costs.
+
+00:04:46.160 --> 00:04:58.341
+The third is about tax clienteles and asset prices. A long line of theory asks how investors in different tax situations sort into different assets, and what that does to prices and returns.
+
+00:04:58.941 --> 00:05:13.427
+The gap is this. We know taxes matter, and we know clienteles matter. But we have little evidence on whether low-tax funds do better or worse before taxes, and so whether investors are paying for tax efficiency or getting it for free.
+
+00:05:14.027 --> 00:05:15.243
+So what do they do?
+
+00:05:15.843 --> 00:05:33.421
+The data are the standard database of United States equity mutual funds, from nineteen ninety to twenty sixteen. There are about forty-eight thousand five hundred fund-year observations. They link it to holdings data, which let them measure fund style and the unrealized gains the fund is sitting on.
+
+00:05:33.421 --> 00:05:40.824
+They also use the top federal tax rates over time, and survey data on how much of each fund is held in retirement plans.
+
+00:05:41.424 --> 00:05:57.808
+The main design is a panel regression. They take a fund's average tax burden over the previous three years and use it to predict the fund's return next year, before and after tax. They control for past return, fees, size, age, turnover and flows.
+
+00:05:57.808 --> 00:06:08.389
+They also include year effects and investment style effects, so they compare funds of a similar style in the same year. This is a predictive regression, not a causal design.
+
+00:06:08.389 --> 00:06:22.171
+The authors' claim is that tax efficiency is a persistent trait of a fund, so the past reveals something about the future, and that the results survive different fixed effects, tax rate assumptions, subperiods and performance measures.
+
+00:06:22.771 --> 00:06:23.880
+Now the results.
+
+00:06:24.480 --> 00:06:42.379
+First, what drives the tax burden? Funds that hold small companies and value stocks have higher burdens, because those styles force the fund to sell stocks that have risen. Funds with outflows, or with volatile flows, have higher burdens, because they have to sell to pay out leaving investors.
+
+00:06:42.379 --> 00:06:50.272
+Higher turnover and bigger gains already sitting in the portfolio also raise the burden. And the tax burden is very persistent.
+
+00:06:50.272 --> 00:07:02.773
+A one-standard-deviation increase in the past burden, which is one point one eight percentage points, predicts a higher burden next year by between zero point four four and zero point four seven points.
+
+00:07:03.373 --> 00:07:22.851
+Second, the main finding. Funds with a high past tax burden do not earn more before tax. They earn less. A one-standard-deviation higher burden over the past three years predicts a before-tax return that is lower by between zero point three nine and zero point five five percentage points per year.
+
+00:07:22.851 --> 00:07:36.483
+After tax, the gap is bigger: between zero point eight seven and zero point nine nine points. About half of that after-tax gap comes from the lower pre-tax return, and the other half from the persistently higher tax bill.
+
+00:07:37.083 --> 00:07:51.141
+So tax-efficient funds are better both before and after tax. That is not what the constraint view predicts. It is also not what the simple model predicts when taxable investors dominate. Flows do not wash the difference away.
+
+00:07:51.141 --> 00:07:57.371
+The authors read this as a puzzle: investors do not appear fully aware of the benefits of tax efficiency.
+
+00:07:57.971 --> 00:08:06.013
+The result holds when they adjust for risk and style using a range of standard models, though it weakens the most with the five-factor model.
+
+00:08:06.013 --> 00:08:16.083
+It also holds in both halves of the sample, with tax burdens measured over one, five or ten years, and whether the burden comes from long-term gains or from dividends.
+
+00:08:16.083 --> 00:08:26.195
+The authors say this suggests the predictability comes mainly from managers' consistent choices about when to realize gains, and not just from the kinds of stocks they hold.
+
+00:08:26.795 --> 00:08:44.843
+Third, why are tax-efficient funds better before tax? The authors break returns into pieces. Three things stand out. Tax-efficient funds have lower trading costs. They have more favorable style exposures. And they are better at stock selection within style. They do not show better style timing.
+
+00:08:44.843 --> 00:08:57.493
+So the authors read this as a selection story: managers who avoid unnecessary taxes tend to be good in other ways too. They find no sign that tax discipline stops managers from using their skill.
+
+00:08:58.093 --> 00:09:11.085
+Fourth, the clientele link. The relationship between tax burden and pre-tax return is strongest for funds held mostly by taxable investors, meaning funds with a small share of retirement plan money.
+
+00:09:11.085 --> 00:09:27.085
+It holds for funds with retirement shares below fifty percent, which cover more than eighty-five percent of the observations. The authors read this as follows: tax-inefficient funds do especially badly when they are held mostly by taxable investors.
+
+00:09:27.685 --> 00:09:45.541
+One more test addresses a worry. A fund may be tax-efficient only by accident, because it is a low-turnover large-company fund. So the authors look at the seventy-nine funds that call themselves tax-managed, and compare them to funds in the same family with similar names or styles.
+
+00:09:45.541 --> 00:09:59.195
+After tax, the tax-managed funds beat their matches by between about zero point eight and one point nine five percentage points a year, depending on the matching. Before tax, they do not significantly underperform.
+
+00:09:59.195 --> 00:10:12.421
+The authors say this supports the view that tax management is cheap, and that the broader pattern reflects style, trading costs and skill. The sample is small, and they note that the pre-tax differences are not significant.
+
+00:10:13.021 --> 00:10:30.237
+The authors' takeaway is that taxes are a cost of active management that is often ignored. Picking stocks or timing the market is hard to do consistently. But avoiding needless tax on investors is comparatively easy, and does not seem to cost anything before tax.
+
+00:10:30.237 --> 00:10:38.408
+Funds with high tax burdens do not make up for it with higher pre-tax returns, and investors do not move money enough to erase the gap.
+
+00:10:39.008 --> 00:10:40.181
+Thanks for listening.
