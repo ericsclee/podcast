@@ -1,0 +1,184 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:17.173
+Today's paper is "The Effect of Principal Reduction on Household Distress: Evidence from Mortgage Cramdown," by Jacelly Cespedes, Carlos Parra, and Clemens Sialm. It appears in the Review of Financial Studies, volume thirty-nine, issue two, in twenty twenty-six.
+
+00:00:17.173 --> 00:00:25.408
+Think of this as the opening of a seminar: the question, the legal setting, the economics, the literature, what they do, and what they find.
+
+00:00:26.008 --> 00:00:35.587
+Let's start with the question. If a household is underwater on its mortgage, and a judge cuts the loan down to the value of the house, does that keep the family in the home?
+
+00:00:36.187 --> 00:00:50.459
+This matters because of what happened in the Great Recession. There was a wave of foreclosures, and the government responded mostly with programs that lowered monthly payments or helped people refinance. Those programs had modest success.
+
+00:00:50.459 --> 00:01:04.389
+One alternative was proposed in two thousand eight: let bankruptcy judges write down the underwater part of a mortgage. It passed the House of Representatives, but it failed in the Senate. So nobody knows what it would have done.
+
+00:01:04.989 --> 00:01:18.344
+The authors study the closest thing to a natural test. Before nineteen ninety-three, some bankruptcy courts in the United States did exactly this. The practice is called mortgage cramdown. Then the Supreme Court banned it.
+
+00:01:18.944 --> 00:01:32.939
+Let me explain the setting. A household in trouble can file for chapter thirteen bankruptcy. The filer proposes a repayment plan, usually over three years, and in return keeps their assets and gets some of their debts discharged.
+
+00:01:32.939 --> 00:01:44.288
+The law says a chapter thirteen plan can change the terms of almost any debt, except a mortgage on the filer's main home. That exception was meant to keep money flowing into home lending.
+
+00:01:44.888 --> 00:02:01.037
+But some courts read the statute differently. They said the law protects a mortgage only up to the value of the house. The part of the loan above the house value is really unsecured debt, like a credit card balance. So the loan could be split in two. The secured part stays.
+
+00:02:01.037 --> 00:02:03.021
+The underwater part can be wiped out.
+
+00:02:03.621 --> 00:02:18.192
+Here is an example from the paper. A couple bought a home in nineteen eighty-three. By nineteen eighty-eight, they owed about thirty-eight thousand dollars on a house worth twenty-two thousand. Their plan cut the secured claim to twenty-two thousand.
+
+00:02:18.792 --> 00:02:34.088
+Two features matter for the economics. First, cramdown did not change the monthly payment. Filers still had to pay the original installments, and had to clear any missed payments. So it is a pure reduction in how much is owed, not in cash flow.
+
+00:02:34.088 --> 00:02:40.637
+The authors compare it to shortening the maturity of the loan. Second, it only helps people who are underwater.
+
+00:02:41.237 --> 00:02:56.832
+That connects to a long debate about why people default on mortgages. One view is liquidity: people default when they cannot afford the payment. Another is debt overhang: if you owe more than the house is worth, you have little reason to keep paying, or to stay.
+
+00:02:56.832 --> 00:03:03.019
+Cramdown is a clean way to isolate the second force, because it moves the debt and leaves the payment alone.
+
+00:03:03.619 --> 00:03:20.259
+The Supreme Court ended all this on June first, nineteen ninety-three, in a case called Nobelman against American Savings Bank. Before that, thirty-eight district courts in twenty-nine states had allowed cramdown at some point between nineteen eighty-one and nineteen ninety-three.
+
+00:03:20.259 --> 00:03:25.208
+Some adopted it on their own. Others adopted it after a higher circuit court ruled.
+
+00:03:25.808 --> 00:03:28.795
+Now the literature. I'd group it into four strands.
+
+00:03:29.395 --> 00:03:45.032
+The first is on bankruptcy and household distress. Earlier work finds that when judges grant chapter thirteen protection, households do better on several measures, including keeping their homes. But that work looks at relief from unsecured debt, not the mortgage.
+
+00:03:45.632 --> 00:03:57.216
+The second is on why households default and what debt relief works. Studies of the Great Recession find that cutting payments or extending the loan helps, while small principal cuts do little.
+
+00:03:57.216 --> 00:04:07.264
+There is also evidence that negative equity alone causes only a minority of defaults, and that people respond more to cash than to the generosity of relief.
+
+00:04:07.864 --> 00:04:17.400
+The third is on cramdown itself. That work is mostly about the lender side. It asks whether allowing cramdown raised borrowing costs or reduced credit.
+
+00:04:17.400 --> 00:04:26.083
+The results suggest small effects: interest rates somewhat higher when cramdown was allowed, and modest changes in mortgage approval when it was banned.
+
+00:04:26.683 --> 00:04:31.867
+The fourth is on the costs of foreclosure, which are large for the family and for the neighborhood.
+
+00:04:32.467 --> 00:04:48.552
+The gap is this. Nobody has measured what large, full principal reductions do to the borrowers who receive them. Policies in the Great Recession cut principal only a little, so most borrowers stayed underwater. Cramdown wiped out the whole underwater portion.
+
+00:04:49.152 --> 00:04:50.368
+So what do they do?
+
+00:04:50.968 --> 00:05:07.800
+The data are new. They collect bankruptcy court dockets from the federal court records system, covering a large share of bankruptcy courts. They match filers to property and foreclosure records from a commercial data provider, and to a public records database for demographics and addresses.
+
+00:05:07.800 --> 00:05:24.120
+They also use a hand-built classification of which courts allowed cramdown and when. The final sample is thirty-six thousand six hundred fifty-five first-time chapter thirteen filers, in twenty-eight offices, from nineteen eighty-nine to nineteen ninety-five.
+
+00:05:24.120 --> 00:05:36.045
+About twenty-three thousand of them filed in courts that allowed cramdown. The two main outcomes are foreclosure within three years, and involuntary sales, meaning sales for less than the mortgage balance.
+
+00:05:36.645 --> 00:05:38.203
+The method has two pieces.
+
+00:05:38.803 --> 00:05:51.773
+The first is an instrumental variable design based on judges. In the offices they use, cases are assigned to judges by a blind rotation. Judges differ a lot in how often they grant protection.
+
+00:05:51.773 --> 00:06:00.371
+The authors measure each judge's leniency using that judge's other cases, and use it to predict whether a given filer gets protection.
+
+00:06:00.371 --> 00:06:16.157
+They argue it is valid because assignment is effectively random, leniency is strongly related to the outcome of the case, and the judge only meets the filer once, at the confirmation hearing, so it is hard for a judge to affect later outcomes in any other way.
+
+00:06:16.157 --> 00:06:25.117
+Filers' characteristics are unrelated to their judge's leniency. The estimates apply to filers whose result depends on which judge they draw.
+
+00:06:25.717 --> 00:06:43.125
+The second piece uses the Supreme Court ruling. Compare the effect of protection before and after June nineteen ninety-three, in courts that allowed cramdown. Filers before the ruling could get both unsecured and mortgage relief. Filers after could get only unsecured relief.
+
+00:06:43.125 --> 00:06:53.771
+A drop in the effect after the ruling is attributed to the loss of principal reduction. They also compare against courts that never allowed cramdown, as a check on the timing.
+
+00:06:53.771 --> 00:07:06.677
+The authors argue the ruling applied to everyone at the same moment and is unrelated to anything particular to these filers, and they show that filer characteristics and the number of filings do not jump around the ruling.
+
+00:07:07.277 --> 00:07:08.387
+Now the results.
+
+00:07:08.987 --> 00:07:24.368
+In courts that allowed cramdown, receiving chapter thirteen protection reduces the three-year foreclosure rate by about twenty-six percentage points. That is a very large effect. It builds over the first few years and then levels off after about three.
+
+00:07:24.368 --> 00:07:28.016
+Involuntary sales fall by about twenty-four percentage points.
+
+00:07:28.616 --> 00:07:46.173
+After the Supreme Court ruling, the effect shrinks sharply. Over the full period, protection cut foreclosures by about twenty-seven points before the ruling and about ten points after. So more than half of the benefit disappears. For involuntary sales, the effect falls to about two points.
+
+00:07:46.773 --> 00:08:01.728
+Compare that with courts that never allowed cramdown. There, chapter thirteen protection reduced foreclosures by only about three percentage points before the ruling. The authors read the gap, about twenty-three points, as the effect of cramdown.
+
+00:08:01.728 --> 00:08:14.421
+Using the before-and-after change in cramdown courts, they get estimates between about seventeen and twenty-five points. Simple regressions without the judge instrument give smaller effects, about twenty-one points.
+
+00:08:14.421 --> 00:08:21.632
+The authors say that is because the underlying reasons households file for bankruptcy also affect later outcomes.
+
+00:08:22.232 --> 00:08:33.048
+The next piece of evidence is about the mechanism. If the benefit comes from erasing negative equity, it should be concentrated where houses lost value. That is what they find.
+
+00:08:33.048 --> 00:08:46.125
+In districts where house prices were falling, with average five-year declines of about ten percent, protection cut foreclosures by about thirty-one points. In districts with rising prices, it was about seven points.
+
+00:08:46.125 --> 00:08:55.725
+After the ruling, the benefit in the falling-price districts dropped by roughly twenty-three points, to about ten. In rising-price districts, nothing much changed.
+
+00:08:56.325 --> 00:09:12.688
+The authors say this fits the debt overhang channel. A reduction in debt, with no reduction in the monthly payment, kept people in their homes. They are careful to say this does not rule out liquidity as a cause of default. Their setting simply does not vary liquidity.
+
+00:09:13.288 --> 00:09:24.552
+There are other results. The benefits appear across groups, but are larger for women. Involuntary sales fall by about forty-two points for women and twenty-one for men before the ruling.
+
+00:09:24.552 --> 00:09:32.189
+The authors note that women are also less likely to be granted protection, and suggest judges may hold them to a higher bar.
+
+00:09:32.789 --> 00:09:47.296
+Households with protection in cramdown courts are about twenty points less likely to move in the next three years, and less likely to sell voluntarily. They also have fewer criminal charges. Most of these differences vanish after the ruling.
+
+00:09:47.896 --> 00:10:05.859
+Refinancing is a nice piece of timing. Nobody refinances in the first three years, because a judge must approve it and the bankruptcy flag blocks lenders. But after five years, protection raises refinancing by about seven points, and by about thirty-two points after ten years.
+
+00:10:05.859 --> 00:10:13.411
+That effect also shrinks after the ruling. So principal reduction first stops default, and later relaxes cash constraints.
+
+00:10:14.011 --> 00:10:27.984
+The authors also look at whether cramdown changed who filed. They find no spike in filings just before the ruling, and no drop after it. They report no change in filer characteristics or local conditions around the ruling.
+
+00:10:28.584 --> 00:10:44.733
+Last, they do a back-of-the-envelope policy calculation for the years two thousand eight to two thousand thirteen. There were about seven point six million bankruptcy filings. About sixty-two percent of filers were homeowners, giving roughly four point seven million.
+
+00:10:44.733 --> 00:11:00.179
+If forty-nine percent of chapter thirteen filers receive protection, that is about two point three million households. Applying the twenty-three point effect gives roughly half a million foreclosures avoided. The authors note this is partial equilibrium.
+
+00:11:00.179 --> 00:11:03.784
+It ignores effects on credit supply, prices, and spillovers.
+
+00:11:04.384 --> 00:11:22.283
+They also discuss the trade-off. Cramdown costs lenders the amount written off. But if the underwater portion is large, those borrowers would otherwise default, and foreclosure losses are bigger than the write-down. The evidence from earlier work suggests the effect on credit costs is small.
+
+00:11:22.883 --> 00:11:32.227
+The authors' takeaway is that large principal reductions, delivered to underwater homeowners, sharply reduce foreclosures and keep families in their homes.
+
+00:11:32.227 --> 00:11:40.675
+They conclude that debt overhang is an important driver of default, and that mortgage cramdown would have been an effective tool in the Great Recession.
+
+00:11:41.275 --> 00:11:42.448
+Thanks for listening.

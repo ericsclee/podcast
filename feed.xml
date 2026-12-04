@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Principal Reduction and Household Distress: Mortgage Cramdown (Cespedes, Parra &amp; Sialm, 2026)</title>
+      <description>Overview of "The Effect of Principal Reduction on Household Distress: Evidence from Mortgage Cramdown," Review of Financial Studies, 2026. What happens to foreclosures and distress when bankruptcy judges can cut mortgage principal.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/cespedes-2026-cramdown/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "The Effect of Principal Reduction on Household Distress: Evidence from Mortgage Cramdown," Review of Financial Studies, 2026. What happens to foreclosures and distress when bankruptcy judges can cut mortgage principal.</p><p><a href="https://ericsclee.github.io/podcast/episodes/cespedes-2026-cramdown/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 00:12:30 +0000</pubDate>
+      <guid isPermaLink="false">cespedes-2026-cramdown</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/cespedes-2026-cramdown/episode.mp3" length="5511528" type="audio/mpeg"/>
+      <itunes:duration>703</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/cespedes-2026-cramdown/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Pension Fund Flows, Exchange Rates, and Covered Interest Parity (Aldunate, Da, Larrain &amp; Sialm, 2025)</title>
       <description>Overview of "Pension fund flows, exchange rates, and covered interest rate parity," Journal of Financial Economics, 2025. How pension fund switches move currency markets and the cross-currency basis.
 
