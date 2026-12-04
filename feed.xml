@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Unobserved Actions of Mutual Funds (Kacperczyk, Sialm &amp; Zheng, 2008)</title>
+      <description>Overview of "Unobserved Actions of Mutual Funds," Review of Financial Studies, 2008. How the gap between a fund's reported returns and its holdings-implied returns reveals skill and hidden actions.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/kacperczyk-2008-unobserved-actions/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Unobserved Actions of Mutual Funds," Review of Financial Studies, 2008. How the gap between a fund's reported returns and its holdings-implied returns reveals skill and hidden actions.</p><p><a href="https://ericsclee.github.io/podcast/episodes/kacperczyk-2008-unobserved-actions/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 00:08:05 +0000</pubDate>
+      <guid isPermaLink="false">kacperczyk-2008-unobserved-actions</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/kacperczyk-2008-unobserved-actions/episode.mp3" length="5102784" type="audio/mpeg"/>
+      <itunes:duration>645</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/kacperczyk-2008-unobserved-actions/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Private Equity Portfolio Company Fees (Phalippou, Rauch &amp; Umber, 2018)</title>
       <description>Overview of "Private equity portfolio company fees," Journal of Financial Economics, 2018. The monitoring and transaction fees that private equity firms charge the companies they own.
 

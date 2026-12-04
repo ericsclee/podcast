@@ -1,0 +1,160 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.691
+Today's paper is "Unobserved Actions of Mutual Funds," by Marcin Kacperczyk, Clemens Sialm, and Lu Zheng. It was published in the Review of Financial Studies in two thousand eight.
+
+00:00:11.691 --> 00:00:20.587
+Think of this as the opening of a seminar: the question, the economics behind it, the literature, how they build their main measure, and what they find.
+
+00:00:21.187 --> 00:00:32.643
+Let's start with the question. Mutual funds disclose a lot. But investors still do not see everything the manager does. What is the hidden part worth? Does it help investors, or hurt them?
+
+00:00:33.243 --> 00:00:47.344
+Here is the setting. An equity mutual fund reports its return every month. That return is what investors actually earn, after fees. The fund also discloses what stocks it holds, but only a few times a year.
+
+00:00:47.344 --> 00:01:00.955
+By law, most of the sample period required disclosure twice a year, and about half of the funds in the sample reported every quarter. So between two disclosure dates, the manager can trade, and nobody outside sees it.
+
+00:01:01.555 --> 00:01:04.371
+That gap in information matters in both directions.
+
+00:01:04.971 --> 00:01:18.773
+On the good side, a skilled manager may time purchases and sales well. A manager who buys a stock that then does well, in the weeks before the next disclosure, adds value that the holdings report will not show until later.
+
+00:01:18.773 --> 00:01:25.728
+A fund might also get shares in initial public offerings at a discount, or earn money by lending out securities.
+
+00:01:26.328 --> 00:01:40.813
+On the bad side, there are hidden costs. Trading has commissions and price impact. There are agency costs: a manager may favor the fund family over the investors, for example by shifting good deals toward certain funds in the family.
+
+00:01:40.813 --> 00:01:50.008
+And there are costs that investors impose on each other, such as arbitrage against stale prices, which transfers value from long-term holders to traders.
+
+00:01:50.608 --> 00:02:00.272
+So the unseen part is a mix of skill and costs, and you cannot separate them cleanly. The authors' idea is to measure the total, and then ask what it tells us.
+
+00:02:00.872 --> 00:02:05.032
+Now, the measure. They call it the return gap. It is built in two steps.
+
+00:02:05.632 --> 00:02:24.619
+First, take the fund's actual net return to investors. Second, build a hypothetical portfolio. This portfolio buys and holds exactly the stocks the fund most recently disclosed, and the authors subtract the fund's expenses from its return. The return gap is the first minus the second.
+
+00:02:25.219 --> 00:02:43.331
+The logic is simple. The hypothetical portfolio contains only what investors could see. So anything in the real return that is not in that portfolio comes from the unseen actions. Good interim trades push the gap up. Trading costs, commissions, and the other hidden costs push it down.
+
+00:02:43.331 --> 00:02:50.584
+The authors say the gap is a direct measure of the value the manager adds or subtracts relative to the disclosed holdings.
+
+00:02:51.184 --> 00:03:06.608
+One more point they stress. Because the gap compares two returns that share the same common shocks, market movements and style exposures mostly cancel out. So the authors argue it is a cleaner, less noisy signal than looking at net returns alone.
+
+00:03:07.208 --> 00:03:10.259
+Now the literature. I would group it into four strands.
+
+00:03:10.859 --> 00:03:22.677
+The first is the large body of work on whether active managers add value. It uses either the returns investors earn or the returns on disclosed holdings. The findings are mixed.
+
+00:03:22.677 --> 00:03:29.824
+Net of costs, the average fund does not beat passive benchmarks, but there are hints of skill in some funds and some measures.
+
+00:03:30.424 --> 00:03:40.216
+The second is work on trading costs and hidden expenses of funds. It estimates what funds pay in commissions and price impact, and finds they are substantial.
+
+00:03:40.816 --> 00:03:57.840
+The third is work on conflicts inside fund families and between investors. It covers subsidies across funds, the allocation of underpriced new issues, window dressing, and stale-price arbitrage. These are all unobserved actions, but each is studied one at a time.
+
+00:03:58.440 --> 00:04:13.203
+The fourth strand is the narrowest. A few earlier papers compare reported returns with holdings returns. They use the difference to estimate total trading costs, to split performance into stock picking and costs, or to look for window dressing.
+
+00:04:13.203 --> 00:04:22.312
+This paper's contribution is to treat the gap itself as a performance measure, study how it varies across funds, and test whether it predicts future performance.
+
+00:04:22.912 --> 00:04:39.552
+Next, the data. They merge fund return data with disclosed stock holdings, over nineteen eighty-four to two thousand three. They keep domestic equity funds only, because holdings data are most complete for them. They drop very small funds and funds with fewer than ten stocks.
+
+00:04:39.552 --> 00:04:55.232
+The final sample has about twenty-five hundred distinct funds and more than two hundred thousand fund-month observations. Holdings cover most of each fund's assets; the average difference in reported assets between the two data sources is about eight percent.
+
+00:04:55.832 --> 00:05:13.091
+Their approach is a measurement-and-prediction exercise, not a causal design. They sort funds on past return gap and look at subsequent performance. The authors argue that this works because the gap is persistent and because the sorting uses only information available with a lag.
+
+00:05:13.091 --> 00:05:17.763
+They also add a three-month delay, to allow time for holdings to become public.
+
+00:05:18.363 --> 00:05:21.051
+Now the results. I would group them into five.
+
+00:05:21.651 --> 00:05:35.411
+First, the average gap is about zero. For all funds, the equal-weighted gap is about one basis point per month, and the value-weighted gap is about negative one basis point. Neither is statistically different from zero.
+
+00:05:35.411 --> 00:05:42.600
+The authors read this as saying that, on average, managers' interim trades create enough value to pay for the hidden costs.
+
+00:05:43.200 --> 00:05:58.091
+Second, behind that average, funds differ a lot. And the differences last. They sort funds on their gap over the past year and track the next five years. Funds with the best gaps keep having good gaps, and funds with the worst keep having bad ones.
+
+00:05:58.091 --> 00:06:10.805
+In the month after sorting, the worst decile has a gap of about negative eleven basis points and the best has about positive fifteen. This holds both before and after adjusting for common risk factors.
+
+00:06:10.805 --> 00:06:17.909
+The authors say this persistence suggests systematic causes, like skill, trading style, or governance, rather than luck.
+
+00:06:18.509 --> 00:06:35.213
+Third, and this is the main result, the gap predicts fund performance. Sort funds into ten groups by past return gap. The top group earns an excess return over the market of about one point two percent a year. The bottom group earns about negative two point two percent.
+
+00:06:35.213 --> 00:06:49.827
+The difference is about three point four percent a year, or twenty-eight basis points a month. It is monotonic across the groups, and it survives adjustments for market, size, value, momentum, liquidity, and changing economic conditions.
+
+00:06:49.827 --> 00:06:53.731
+The top five groups beat the bottom five in eighteen of the twenty years.
+
+00:06:54.331 --> 00:07:09.221
+They then apply a filter from other work that screens out funds whose past numbers are probably just estimation noise. With it, the spread in four-factor abnormal returns grows from about twenty-two basis points a month to about fifty-four.
+
+00:07:09.221 --> 00:07:15.984
+And the top group's abnormal return becomes significantly positive on most measures, even after expenses.
+
+00:07:16.584 --> 00:07:27.784
+An important note: investors cannot short mutual funds. So the authors frame this as a way to avoid bad funds and tilt toward good ones, not as a pure long-short trade.
+
+00:07:28.384 --> 00:07:45.067
+Fourth, the gap adds information beyond the usual suspects. Funds with high expense ratios do worse, but the gap predicts performance with a bigger spread than expenses do. Past holdings returns do not predict abnormal performance once momentum is controlled.
+
+00:07:45.067 --> 00:07:58.037
+And when they add back expenses and estimated trading costs, the pattern remains. The top decile earns about two point six percent a year before all costs, which the authors read as real investment ability.
+
+00:07:58.037 --> 00:08:15.381
+The bottom decile earns roughly zero before costs, so it lags mainly because of expenses and trading costs. In regressions with many controls, a one standard deviation higher past gap raises next-month abnormal returns by between about seven and ten basis points.
+
+00:08:15.981 --> 00:08:29.827
+Fifth, what is behind the gap? Here the evidence on mechanisms is suggestive. Funds with higher estimated trading costs have lower gaps, and the relation is about one for one, as you would expect if costs flow straight through.
+
+00:08:29.827 --> 00:08:44.163
+Funds that hold more recently listed stocks have higher gaps, which fits the idea that they received discounted new-issue shares. A one percent larger weight in these stocks goes with a gap about twenty-three basis points higher per month.
+
+00:08:44.763 --> 00:08:56.816
+Then there is opacity. For each fund, the authors compute the correlation between its holdings return and its actual return. Most funds are very close, about ninety-eight percent on average.
+
+00:08:56.816 --> 00:09:12.837
+But funds with a low correlation, meaning their disclosed holdings say little about what they really do, have lower gaps. The authors read this as a sign of agency problems: funds that hide their actual strategy tend to hide costs, not clever ideas.
+
+00:09:13.437 --> 00:09:25.384
+Other patterns fit existing work. Small funds, and funds in large families, have better gaps. Funds with recent inflows have better gaps, consistent with investors' money being smart.
+
+00:09:25.384 --> 00:09:39.251
+Index funds have lower gaps, which the authors take as reflecting costs alone, since index funds have few interim trades that could create value. Funds tilted toward large stocks and momentum stocks have lower gaps.
+
+00:09:39.851 --> 00:09:51.349
+The authors also address two concerns about what the gap really measures. One is market impact. A fund that slowly builds a position will mechanically show a gap that is not about skill.
+
+00:09:51.349 --> 00:10:07.712
+They argue this cannot explain the predictive result, because heavy-impact funds do not have higher gaps, and the predictive spread appears within every market impact group. The other is holdings the data do not identify. Again, the predictive spread holds across groups.
+
+00:10:08.312 --> 00:10:26.893
+The authors' conclusion is this. The return gap captures what the manager does that investors cannot see. It reflects skill, trading costs, and agency costs, all mixed together. On average the net effect is zero. But it differs sharply across funds, it persists, and it predicts future performance.
+
+00:10:26.893 --> 00:10:42.701
+Funds whose hidden actions have added value keep doing so, and funds whose hidden actions have hurt investors keep doing that too. So the gap helps spot funds that destroy value, and funds that create it, using information that disclosure alone does not show.
+
+00:10:43.301 --> 00:10:44.475
+Thanks for listening.
