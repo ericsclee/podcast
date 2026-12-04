@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.373
+Today's paper is "Style Investing," by Nicholas Barberis and Andrei Shleifer. It appeared in the Journal of Financial Economics in two thousand three. Think of this as the opening of a seminar.
+
+00:00:12.373 --> 00:00:24.917
+This is a theory paper, so I will cover the motivation, the key assumptions, a sketch of the economy in words, the main results and their intuition, a brief word on extensions, and the authors' takeaways.
+
+00:00:25.517 --> 00:00:44.035
+Let's start with the motivation. Investors do not usually choose among thousands of individual securities. They first sort assets into broad groups, such as small stocks, value stocks, growth stocks, government bonds, or stocks in one industry. Then they decide how much money to put in each group.
+
+00:00:44.035 --> 00:00:48.365
+The authors call these groups styles, and they call the practice style investing.
+
+00:00:48.965 --> 00:01:03.451
+Why do investors do this? The authors give two reasons. First, categories simplify a hard problem. Choosing among ten styles is far easier than choosing among thousands of stocks. Second, styles create peer groups.
+
+00:01:03.451 --> 00:01:17.403
+A money manager who says "I run a value fund" can be judged against other value managers. Pension funds, foundations and endowments are especially drawn to this, because as fiduciaries they follow systematic rules.
+
+00:01:17.403 --> 00:01:22.843
+And the industry has responded, since most pension fund managers now identify with a style.
+
+00:01:23.443 --> 00:01:36.435
+The question is what happens to prices when many investors work this way. If money moves between styles, then assets that happen to share a label may move together for reasons that have nothing to do with their cash flows.
+
+00:01:37.035 --> 00:01:49.408
+This connects to a set of puzzling facts. Small stocks and value stocks each have a strong common factor in their returns. But when researchers look for a matching common factor in their earnings, the link is weak.
+
+00:01:49.408 --> 00:02:05.899
+Value stocks also did very badly in nineteen ninety-eight and nineteen ninety-nine, even though their earnings and sales growth were good. And when a stock is added to a market index, it starts to move more closely with that index, even though nothing about its business has changed.
+
+00:02:06.499 --> 00:02:20.557
+Now the literature, by theme. The first strand is models of feedback trading, where some investors chase past returns and push prices away from fundamental value. In those models, the chasing happens asset by asset.
+
+00:02:20.557 --> 00:02:29.667
+The second strand is models where investors learn slowly about the growth of cash flows, and these also tend to work at the level of the individual asset.
+
+00:02:29.667 --> 00:02:39.309
+A third strand shows that investors with limited attention may group assets into categories, but those models still tie the groups to cash flow similarities.
+
+00:02:39.309 --> 00:02:57.613
+A fourth strand explains comovement through the wealth of financial intermediaries, or through assets being held by one particular class of investor. The gap this paper fills is that nobody had studied what happens when investors allocate at the style level and do so based on relative performance.
+
+00:02:57.613 --> 00:03:02.221
+The authors say neither of these two features had received much attention in theory.
+
+00:03:02.821 --> 00:03:07.259
+So what are the key assumptions? There are two, and the whole paper follows from them.
+
+00:03:07.859 --> 00:03:18.077
+The first assumption is that some investors allocate money at the level of a style, not at the level of the individual asset. They do not distinguish among assets within a style.
+
+00:03:18.677 --> 00:03:35.317
+The second is that they decide how much to put in each style based on how that style has performed relative to the other styles. They move money into styles that have done well, and they pay for it by pulling money out of styles that have done poorly. The authors motivate this in two ways.
+
+00:03:35.317 --> 00:03:51.360
+One is that investors extrapolate: they expect past returns to continue. The other is that investors want to keep their overall allocation to stocks near a preset target. So they will happily shuffle between equity styles, but are reluctant to change the total.
+
+00:03:51.360 --> 00:04:08.853
+Put the two together, and demand depends on relative performance. The authors add that this behavior can also come from a psychological bias toward overweighting recent returns, or from agency concerns, because it is easier to justify chasing a winner to the people who monitor you.
+
+00:04:08.853 --> 00:04:16.725
+They also note that pulling money from just one other style is natural, because many styles come in twin pairs, like value and growth.
+
+00:04:17.325 --> 00:04:19.032
+Now the set-up, as a story.
+
+00:04:19.632 --> 00:04:35.205
+There are two kinds of investors. The first are called switchers. They are the style investors I just described. Each period they look back over the past performance of the two styles, giving more weight to recent periods, and they tilt toward the style that has done better.
+
+00:04:35.205 --> 00:04:43.355
+They hold the same amount of every asset in a style. They are not modeled as maximizing anything. Their demand is simply a rule.
+
+00:04:43.955 --> 00:05:01.171
+The second kind are fundamental traders. They are the arbitrageurs. They are forward looking, they know what the assets will eventually pay, and they dislike risk. They act like market makers. They absorb the switchers' demand and lean against it. But there is a catch. They have a short horizon.
+
+00:05:01.171 --> 00:05:14.952
+They care about their wealth one period ahead, so they worry that switchers may push prices even further away next period. As a result, they are timid. They trade against the switchers, but not enough to eliminate the mispricing.
+
+00:05:14.952 --> 00:05:24.637
+The authors justify the short horizon with the idea that investors judge arbitrageurs by short term results and pull money after bad performance.
+
+00:05:25.237 --> 00:05:38.997
+The economy has two styles. Assets pay a single final dividend, and news about it arrives over time. That news has three parts: a market-wide piece, a piece shared within a style, and a piece specific to one asset.
+
+00:05:38.997 --> 00:05:45.333
+So there is a real cash-flow reason for assets in a style to move together, but the main results do not need it.
+
+00:05:45.933 --> 00:06:00.589
+What hurts in this economy? Prices drift away from fundamental value, and they do so for a long time. The only force bringing them back is the limited trading of the fundamental traders, bad news, or flows going to a competing style.
+
+00:06:01.189 --> 00:06:16.997
+That gives the paper's central picture, a life cycle for a style. Good news about a style's fundamentals lifts its price. Switchers notice the outperformance and put in more money, which lifts the price further, which attracts more switchers. The style matures.
+
+00:06:16.997 --> 00:06:23.547
+Eventually the flows fade, and the price falls back toward fundamental value. Then the cycle can begin again.
+
+00:06:24.147 --> 00:06:40.851
+There is a second effect that the authors call an externality. When money flows into one style, it comes out of the other. So good news about style X pushes down the price of style Y, even though nothing has happened to Y. That in turn makes Y look worse, and more money leaves.
+
+00:06:41.451 --> 00:06:47.509
+Now the key results. The authors state them as propositions and illustrate them with simulations.
+
+00:06:48.109 --> 00:06:57.176
+First, assets in the same style comove too much. Their returns are more correlated than their cash flows. Switchers buy and sell the whole style together.
+
+00:06:57.176 --> 00:07:11.768
+In the simulation, the return correlation within a style is about zero point three four, compared with about zero point one four for the cash flows. The authors stress that this can happen even if the cash flows are completely uncorrelated.
+
+00:07:11.768 --> 00:07:28.067
+That is the explanation they offer for the weak link between return factors and earnings factors for small and value stocks. They also suggest that for value stocks, either value is itself a style, or the real styles are industries that have fallen out of favor.
+
+00:07:28.667 --> 00:07:37.691
+Second, assets in different styles comove too little. Because money flows from one style to the other, the two styles are pushed in opposite directions.
+
+00:07:37.691 --> 00:07:47.120
+The authors apply this to value stocks in nineteen ninety-eight and ninety-nine, where large growth stocks may have drawn money away from value, regardless of earnings.
+
+00:07:47.720 --> 00:08:03.699
+Third, when an asset is moved into a new style, its comovement with that style goes up, even with unchanged cash flows. This fits the evidence on stocks added to an index. The authors present this as one of the more distinctive predictions of the model.
+
+00:08:04.299 --> 00:08:22.112
+Fourth, style returns have a rich pattern of autocorrelation. Own returns are positively autocorrelated in the short run and negatively in the long run, because flows push prices up and then the move is reversed. That part is not unique to this paper, and the authors say so.
+
+00:08:22.112 --> 00:08:31.776
+What is more unique is the cross pattern. A good return on one style predicts a bad return on the other style in the short run, and a good return in the long run.
+
+00:08:31.776 --> 00:08:40.736
+In the simulation, the first order own correlation is about zero point five, and the cross correlation is the same size with the opposite sign.
+
+00:08:41.336 --> 00:08:55.800
+Fifth, strategies that buy winners or buy cheap assets earn positive returns at the level of individual assets, as in many other models. But the paper predicts that the same strategies applied at the style level do at least as well.
+
+00:08:55.800 --> 00:09:08.536
+Strategies that work within a style, buying the stock that did better than its own style, earn nothing. The logic is that the mispricing lives at the style level, so a style neutral strategy has nothing to exploit.
+
+00:09:08.536 --> 00:09:25.112
+The authors note that this relies on their strong simplification that all the noise trading is at the style level. If some of it is at the asset level, the style strategies still do well, but not necessarily better, and the within-style strategies would earn a little more than zero.
+
+00:09:25.712 --> 00:09:42.160
+The authors then show that the simulated data can reproduce the three-part value puzzle. Value stocks earn a premium that the standard market model cannot explain. Their returns share a common factor. And that factor lines up poorly with the common factor in earnings.
+
+00:09:42.160 --> 00:09:44.571
+All of this arises with no role for risk.
+
+00:09:45.171 --> 00:10:03.389
+Sixth, an arbitrageur who understands the model does best by combining style momentum and style value. When switcher flows are very persistent, as in their example, the best strategy looks mostly like style momentum. It pays to ride along with the switchers rather than bet against them.
+
+00:10:03.389 --> 00:10:06.355
+When flows are less persistent, value gets more weight.
+
+00:10:06.955 --> 00:10:10.453
+On evidence, the authors mostly point to existing studies.
+
+00:10:10.453 --> 00:10:29.845
+They note that stock returns show positive then negative autocorrelation, that industry and size based momentum strategies have done about as well as stock momentum, that within-industry momentum has not paid, and that index additions and the twin share case of Royal Dutch and Shell fit the comovement story.
+
+00:10:29.845 --> 00:10:45.696
+They also read the rise and fall of the small stock effect after its discovery in the late nineteen seventies as a possible style cycle. They are careful to say that some of this evidence is partial, and that some of the tests are hard because styles overlap.
+
+00:10:46.296 --> 00:10:55.384
+Extensions, briefly. A style can be an index, which gives the same predictions, and which should grow stronger as indexing has become more important.
+
+00:10:55.384 --> 00:11:05.027
+And a style can be defined by price, like small stocks, in which case a stock that rises enough leaves the style, which can limit how far its price runs.
+
+00:11:05.627 --> 00:11:17.083
+Let me close with the authors' takeaways. When investors sort assets into styles and chase relative performance, prices swing away from fundamentals and styles go through booms and busts.
+
+00:11:17.083 --> 00:11:33.211
+Assets in a style comove too much, assets in different styles comove too little, and a stock's comovement changes when it changes style. These effects can appear without any link to risk or cash flows. The authors compare their world to the one Fischer Black described.
+
+00:11:33.211 --> 00:11:48.677
+Markets are not efficient, since there are real profits for someone with a good model. But prices are noisy, patterns are complex and change over time, and without knowing which style is in favor, arbitrage is risky. Still, the markets are not anarchic.
+
+00:11:48.677 --> 00:11:55.184
+Prices are pulled toward fundamentals in the long run, and the model gives specific predictions that can be tested.
+
+00:11:55.784 --> 00:11:56.957
+Thanks for listening.

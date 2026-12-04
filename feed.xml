@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Style Investing (Barberis &amp; Shleifer, 2003)</title>
+      <description>Overview of "Style Investing," Journal of Financial Economics, 2003. A model of investors who allocate across asset styles based on past performance, and what that implies for style momentum and comovement.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/barberis-2003-style-investing/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Style Investing," Journal of Financial Economics, 2003. A model of investors who allocate across asset styles based on past performance, and what that implies for style momentum and comovement.</p><p><a href="https://ericsclee.github.io/podcast/episodes/barberis-2003-style-investing/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 00:33:25 +0000</pubDate>
+      <guid isPermaLink="false">barberis-2003-style-investing</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/barberis-2003-style-investing/episode.mp3" length="5688888" type="audio/mpeg"/>
+      <itunes:duration>717</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/barberis-2003-style-investing/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Efficiently Inefficient Markets for Assets and Asset Management (Garleanu &amp; Pedersen, 2018)</title>
       <description>Overview of "Efficiently Inefficient Markets for Assets and Asset Management," Journal of Finance, 2018. A model in which costly search for managers and costly information production jointly determine how inefficient markets are and what managers earn.
 
