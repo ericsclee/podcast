@@ -12,6 +12,19 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://ericsclee.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Market Liquidity and Funding Liquidity (Brunnermeier &amp; Pedersen, 2009)</title>
+      <description>Overview of "Market Liquidity and Funding Liquidity," Review of Financial Studies, 2009. A model of how traders' funding constraints and market liquidity reinforce each other, producing liquidity spirals.
+
+Read the script: https://ericsclee.github.io/podcast/episodes/brunnermeier-2009-liquidity/script.html</description>
+      <content:encoded><![CDATA[<p>Overview of "Market Liquidity and Funding Liquidity," Review of Financial Studies, 2009. A model of how traders' funding constraints and market liquidity reinforce each other, producing liquidity spirals.</p><p><a href="https://ericsclee.github.io/podcast/episodes/brunnermeier-2009-liquidity/script.html">Read the script</a></p>]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 00:31:38 +0000</pubDate>
+      <guid isPermaLink="false">brunnermeier-2009-liquidity</guid>
+      <enclosure url="https://ericsclee.github.io/podcast/episodes/brunnermeier-2009-liquidity/episode.mp3" length="5492592" type="audio/mpeg"/>
+      <itunes:duration>691</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ericsclee.github.io/podcast/episodes/brunnermeier-2009-liquidity/episode.vtt" type="text/vtt" language="en"/>
+    </item>
+    <item>
       <title>Principal Reduction and Household Distress: Mortgage Cramdown (Cespedes, Parra &amp; Sialm, 2026)</title>
       <description>Overview of "The Effect of Principal Reduction on Household Distress: Evidence from Mortgage Cramdown," Review of Financial Studies, 2026. What happens to foreclosures and distress when bankruptcy judges can cut mortgage principal.
 

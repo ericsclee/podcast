@@ -1,0 +1,163 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.776
+Today's paper is "Market Liquidity and Funding Liquidity," by Markus Brunnermeier and Lasse Pedersen. It appeared in the Review of Financial Studies, volume twenty-two, in two thousand nine.
+
+00:00:11.776 --> 00:00:21.653
+Think of this as the opening of a seminar: why they wrote the model, the key assumptions, a sketch of the economy, the main results, and what the authors take away.
+
+00:00:22.253 --> 00:00:39.000
+Let's start with the motivation. Anyone who has watched a market in a crisis has seen the same pattern. Trading in a security is easy one day. A few days later, it is hard, and prices move far away from any sensible estimate of value. The paper starts from this.
+
+00:00:39.600 --> 00:00:56.965
+Researchers had documented several facts about market liquidity. By market liquidity, I mean how easily an asset can be traded without moving its price. Liquidity can suddenly dry up. Liquidity moves together across different securities. Liquidity is related to volatility.
+
+00:00:56.965 --> 00:01:03.899
+In a flight to quality, risky securities become especially illiquid. And liquidity moves with the overall market.
+
+00:01:04.499 --> 00:01:18.664
+Each of these had its own explanation. The authors want one framework that explains all of them. Their idea is that the people who provide market liquidity, such as dealers, hedge funds, and investment banks, need funding to do it.
+
+00:01:18.664 --> 00:01:30.291
+So the key link is between market liquidity and what they call funding liquidity. Funding liquidity is how easily a trader can raise funding. The paper's claim is that the two feed on each other.
+
+00:01:30.891 --> 00:01:48.619
+Now the first key assumption. Trading requires capital. When a trader buys a security, he can borrow against it, but he cannot borrow the whole price. The gap between the price and what the lender will advance is called the margin, or haircut, and the trader must pay it from his own capital.
+
+00:01:48.619 --> 00:02:06.624
+Short selling works the same way. It also needs a margin. So the total margin on all of a trader's positions cannot exceed his capital. This is the central constraint in the paper, and the authors spend a long appendix showing that hedge funds, banks, and market makers all face something like it.
+
+00:02:07.224 --> 00:02:23.437
+The second key assumption is about who sets the margins, and how. The lenders, whom the authors call financiers, set margins to protect themselves. Each period, they choose a margin large enough that the chance of a loss beyond it is very small, around one percent.
+
+00:02:23.437 --> 00:02:30.968
+And they can change the margin every period. So a trader faces a risk that his financing gets more expensive or is cut.
+
+00:02:31.568 --> 00:02:50.341
+The third assumption is what the lenders know. The authors consider two benchmarks. Informed lenders know the true fundamental value of the asset. Uninformed lenders see only prices. They cannot tell whether a price move comes from news about fundamentals or from a temporary shortage of liquidity.
+
+00:02:50.341 --> 00:02:57.275
+The authors say this second case fits how margins are set in practice, which mostly looks at recent price movements.
+
+00:02:57.875 --> 00:03:10.781
+The fourth assumption is that fundamental volatility is not constant. After a large shock to fundamentals, volatility is expected to be higher. So a big price move makes lenders expect more risk ahead.
+
+00:03:11.381 --> 00:03:15.008
+Now a rough sketch of the economy. There are three kinds of agents.
+
+00:03:15.608 --> 00:03:26.467
+The first are customers. They are risk-averse, and each will receive an endowment of shares later, which is a shock that exposes them to risk. Taken together, the shocks cancel out.
+
+00:03:26.467 --> 00:03:42.381
+So if all customers were in the market at once, they could simply trade with each other and there would be no need for a middleman. The problem is that they arrive one after another, with some small probability. When only the early customers are present, their shocks are not offset.
+
+00:03:42.381 --> 00:03:48.717
+There is an order imbalance, and these customers want to sell or buy right away. They are demanding immediacy.
+
+00:03:49.317 --> 00:04:05.488
+The second are speculators. They are the liquidity providers. They are risk-neutral, so the only thing that holds them back is the margin constraint. They buy from the early customers at a discount and sell to the later customers when prices return to fundamental value.
+
+00:04:05.488 --> 00:04:16.752
+They spread their capital across assets where profit per dollar of margin is highest. They also care about the risk of being wiped out, because losing all their pledgeable capital is costly.
+
+00:04:17.352 --> 00:04:23.219
+The third are the financiers. They lend to the speculators against collateral and set the margins.
+
+00:04:23.819 --> 00:04:38.347
+The paper defines market illiquidity as the gap between the price and the fundamental value. And it defines funding illiquidity as how scarce the speculators' capital is, meaning how much an extra dollar is worth to them. That is the setting.
+
+00:04:38.347 --> 00:04:46.005
+What hurts the speculators is that their capital can fall, through losses or a higher margin, just when the best opportunities appear.
+
+00:04:46.605 --> 00:04:47.715
+Now the results.
+
+00:04:48.315 --> 00:05:05.317
+The first result links the two kinds of liquidity. For any asset, market illiquidity equals the asset's margin times the speculators' cost of capital. The logic is that speculators spread their money across assets until the profit per dollar of margin is the same everywhere.
+
+00:05:05.317 --> 00:05:16.155
+So an asset that uses more margin must offer a bigger discount to be worth holding. A shock to speculators' funding therefore raises illiquidity in every asset they hold.
+
+00:05:16.755 --> 00:05:27.933
+The second result is about margins, and it is a surprising one. If lenders are informed, margins can actually fall as the market becomes less liquid. The reason is a cushion.
+
+00:05:27.933 --> 00:05:39.325
+If the price is far below value, and lenders know it will recover, then the speculator who buys has a built-in gain that protects the lender. So the authors call these margins stabilizing.
+
+00:05:39.925 --> 00:05:53.941
+But if lenders are uninformed, the opposite can happen. A liquidity shock makes prices swing. The lenders read the swing as a sign of fundamental risk, and raise margins. The authors call this destabilizing margins.
+
+00:05:53.941 --> 00:06:11.563
+They show that margins on futures did rise sharply in the crises of nineteen eighty-seven, nineteen ninety, nineteen ninety-eight, and two thousand seven. In October nineteen eighty-seven, a futures margin rose from about five thousand dollars to fifteen thousand dollars per contract.
+
+00:06:12.163 --> 00:06:29.656
+The third result is fragility. When margins are destabilizing, or when speculators already hold a large position that loses when prices move against them, there can be two equilibria. In one, the market is liquid, margins are low, and speculators can keep it liquid.
+
+00:06:29.656 --> 00:06:43.864
+In the other, the market is illiquid, margins are high, and speculators cannot afford to help. Then a small loss to speculators' capital can push the market from the first to the second. Liquidity does not fall gradually. It jumps.
+
+00:06:43.864 --> 00:06:51.864
+The authors point to the Russian default in nineteen ninety-eight, a small loss compared to global capital that still shook world markets.
+
+00:06:52.464 --> 00:07:11.003
+The fourth result is the liquidity spirals. There are two. In the margin spiral, a funding shock makes speculators trade less, which moves prices, which raises margins, which tightens funding again. In the loss spiral, speculators hold a position that loses when prices move away from value.
+
+00:07:11.003 --> 00:07:22.885
+They lose money, must sell more, and prices fall further. The authors show that the two spirals reinforce each other, so together they do more than the sum of the parts. There is also a paradox here.
+
+00:07:22.885 --> 00:07:39.760
+When customers demand more immediacy, speculators may supply less, because the stress is exactly what drives them into their constraint. They tie this to the nineteen eighty-seven crash, when thirteen specialist units on the New York Stock Exchange ran out of buying power.
+
+00:07:40.360 --> 00:07:56.253
+The fifth result is about many assets. Because the same speculators are the marginal buyers everywhere, a funding shock hits all the assets together. That gives commonality in liquidity. Jumps in liquidity also happen at the same time across assets.
+
+00:07:56.253 --> 00:08:09.011
+And since margins are bigger for volatile assets, those assets are less liquid on average. When funding gets tight, speculators cut back most in the assets that use the most capital. That is flight to quality.
+
+00:08:09.011 --> 00:08:17.821
+Because market makers tend to hold net long positions, capital problems come in market downturns, which explains why liquidity moves with the market.
+
+00:08:18.421 --> 00:08:37.259
+The sixth result concerns the period before constraints bind. Even when speculators are not yet constrained, the risk of becoming constrained matters. Prices are lower, and risk premiums are higher, for assets that pay off badly when funding is tight. Speculators therefore keep a safety buffer.
+
+00:08:37.259 --> 00:08:50.891
+The same mechanism makes speculator returns negatively skewed, because losses are amplified by spirals and gains are not. The authors link this to the skewed returns of hedge funds and currency carry trades.
+
+00:08:50.891 --> 00:09:00.576
+They also give the example of Long-Term Capital Management, which had fixed its margins for several weeks but still failed in the spiral of nineteen ninety-eight.
+
+00:09:01.176 --> 00:09:19.523
+On the literature, I'd group it in four strands. One is market microstructure, which studies how dealers provide liquidity, but usually ignores their financing limits. A second is the limits-to-arbitrage work, which stresses that traders can be forced to unwind when their investors withdraw funds.
+
+00:09:19.523 --> 00:09:37.677
+This paper looks instead at the risk that lenders tighten financing. A third is the work in corporate finance, banking, and macroeconomics where collateral constraints amplify shocks. The fourth is earlier models with margin-constrained traders. Those generally take the margin as fixed.
+
+00:09:37.677 --> 00:09:44.269
+The contribution here is to let margins respond to market conditions, and to study the feedback with prices.
+
+00:09:44.869 --> 00:09:57.392
+The extensions are brief. The authors show that the same logic applies to banks, whose capital rules act like a margin, so that rules based on recent volatility make the system more procyclical.
+
+00:09:57.392 --> 00:10:03.813
+They also note that the model works as one of slow-moving capital, since speculators cannot quickly raise new money.
+
+00:10:04.413 --> 00:10:20.605
+The model also gives testable predictions. Speculator capital and volatility should help explain liquidity and risk premiums. A capital shock should reduce liquidity, and the effect should be nonlinear, strongest when speculators are already close to their constraint.
+
+00:10:20.605 --> 00:10:38.163
+The effect should be larger for high-margin securities. And margins should rise with illiquidity when lenders find it hard to learn fundamentals. They also note that existing evidence is consistent with these predictions, including studies of market makers and convertible bond arbitrage.
+
+00:10:38.763 --> 00:10:48.533
+Let me close with the authors' takeaways. First, market liquidity and funding liquidity are two sides of one problem, and they can reinforce each other in spirals.
+
+00:10:48.533 --> 00:11:07.904
+Second, this one framework explains five features of liquidity: sudden dry-ups, commonality across assets, the link to volatility, flight to quality, and co-movement with the market. Third, margins can be destabilizing, and that is a key source of fragility. Finally, they draw a policy lesson.
+
+00:11:07.904 --> 00:11:18.571
+A central bank that can tell liquidity shocks from fundamental shocks can say so, and urge lenders to ease their requirements, as the New York Fed did in nineteen eighty-seven.
+
+00:11:18.571 --> 00:11:29.387
+A central bank can also improve liquidity by supporting speculators' funding, or simply by stating that it will, which loosens margins because lenders expect less bad news.
+
+00:11:29.987 --> 00:11:31.160
+Thanks for listening.
